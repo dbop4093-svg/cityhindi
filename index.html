@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>SHAHAR HUMINT & BOS TRAINING APP — ROMAN HINDI (ZERO INTERNET)</title>
+  <title>SHAHAR HUMINT & BOS TRAINING APP — JAWAN EDITION v3 (12 SPOTS • 12 SCENARIOS • POCKET CHEAT-SHEET)</title>
   <style>
     :root {
       --bg-base: #070c14;
@@ -36,7 +36,7 @@
       color: var(--text-primary);
       font-family: var(--font-sans);
       font-size: 14.5px;
-      line-height: 1.48;
+      line-height: 1.5;
       min-height: 100vh;
       overflow-x: hidden;
     }
@@ -52,7 +52,7 @@
     }
 
     .header-inner {
-      max-width: 1340px;
+      max-width: 1380px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
@@ -77,7 +77,7 @@
     }
 
     .brand-title {
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 900;
       letter-spacing: 0.03em;
       background: linear-gradient(90deg, #f8fafc 0%, #6ee7b7 55%, #67e8f9 100%);
@@ -86,7 +86,7 @@
     }
 
     .brand-sub {
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-family: var(--font-mono);
       color: #6ee7b7;
       display: flex;
@@ -119,7 +119,7 @@
       border-radius: 10px;
       padding: 6px 10px;
       font-family: var(--font-mono);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 800;
       color: #67e8f9;
     }
@@ -127,7 +127,7 @@
     .hdr-btn {
       padding: 7px 10px;
       border-radius: 10px;
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 800;
       cursor: pointer;
       border: 1px solid transparent;
@@ -146,10 +146,10 @@
     }
 
     .tab-bar-inner {
-      max-width: 1340px;
+      max-width: 1380px;
       margin: 0 auto;
       display: flex;
-      gap: 7px;
+      gap: 6px;
       overflow-x: auto;
       scrollbar-width: none;
     }
@@ -157,12 +157,12 @@
 
     .nav-tab {
       flex: 1 0 auto;
-      padding: 9px 13px;
+      padding: 8px 12px;
       border-radius: 999px;
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       color: var(--text-secondary);
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
@@ -179,7 +179,7 @@
     @media (max-width: 820px) { .tab-bar { top: 102px; } }
 
     .main-wrap {
-      max-width: 1340px;
+      max-width: 1380px;
       margin: 0 auto;
       padding: 16px 14px 90px;
     }
@@ -205,7 +205,7 @@
       gap: 10px;
     }
 
-    .banner-title { font-size: 1.05rem; font-weight: 900; color: #f8fafc; }
+    .banner-title { font-size: 1.04rem; font-weight: 900; color: #f8fafc; }
     .banner-sub { font-size: 0.8rem; color: var(--text-secondary); margin-top: 2px; }
 
     .card {
@@ -359,14 +359,36 @@
     .r-block.amber { border-left-color: var(--amber); }
     .r-block.violet { border-left-color: var(--violet); }
     .r-block.crimson { border-left-color: var(--crimson); }
-    .r-title { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 900; text-transform: uppercase; margin-bottom: 4px; color: #67e8f9; }
+    .r-title { font-family: var(--font-mono); font-size: 0.73rem; font-weight: 900; text-transform: uppercase; margin-bottom: 4px; color: #67e8f9; }
     .r-body { font-size: 0.82rem; color: var(--text-primary); white-space: pre-line; }
 
-    .mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 6px; }
-    @media (max-width: 620px) { .mini-grid { grid-template-columns: 1fr; } }
-    .m-box { background: var(--bg-input); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 8px 10px; }
-    .m-lbl { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 800; color: var(--amber); margin-bottom: 3px; }
-    .m-val { font-size: 0.79rem; color: #f1f5f9; }
+    .m-box { background: var(--bg-input); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 10px 11px; }
+    .m-lbl { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 800; color: var(--amber); margin-bottom: 4px; }
+    .m-val { font-size: 0.8rem; color: #f1f5f9; white-space: pre-line; }
+
+    .dc-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--crimson);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .dc-item.checked {
+      background: rgba(239, 68, 68, 0.16);
+      border-color: var(--crimson);
+    }
+    .dc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-weight: 900;
+      font-size: 0.82rem;
+      color: #fca5a5;
+    }
 
     .log-stream {
       background: var(--bg-input);
@@ -441,10 +463,10 @@
           </svg>
         </div>
         <div>
-          <div class="brand-title">SHAHAR HUMINT &amp; BOS TRAINING APP — JAWAN EDITION (ROMAN HINDI)</div>
+          <div class="brand-title">SHAHAR HUMINT &amp; BOS TRAINING APP — JAWAN EDITION v3 (12 SPOTS • 12 SCENARIOS • POCKET CHEAT-SHEET)</div>
           <div class="brand-sub">
             <span class="offline-dot"></span>
-            <span>ZERO INTERNET • BANGALORE &amp; BOMBAY SHAHAR SOURCE OPS • 5D &amp; REVERSE 5D • HIDDEN BOS • COUNTER-DOUBLE-CROSS</span>
+            <span>ZERO INTERNET • 12 CITY SPOTS (72 TQ + 72 PITCHES) • 12 SCENARIOS • 28 DOUBLE-CROSS SIGNALS • POCKET CHEAT-SHEET</span>
           </div>
         </div>
       </div>
@@ -459,11 +481,14 @@
 
   <nav class="tab-bar">
     <div class="tab-bar-inner">
-      <button type="button" class="nav-tab active" data-tab="tab-sources">1. Shahar Source Creation &amp; Spots</button>
-      <button type="button" class="nav-tab" data-tab="tab-bos">2. Hidden BOS &amp; Cross-Border Leads</button>
-      <button type="button" class="nav-tab" data-tab="tab-5d">3. 5D, Reverse 5D &amp; Class Notes</button>
-      <button type="button" class="nav-tab" data-tab="tab-counter">4. Counter-Double-Cross &amp; Meet Tab</button>
-      <button type="button" class="nav-tab" data-tab="tab-lab">5. Jawan Field Lab &amp; Test</button>
+      <button type="button" class="nav-tab active" data-tab="tab-sources">1. Shahar Spots &amp; Proximity</button>
+      <button type="button" class="nav-tab" data-tab="tab-approach">2. Approach, Cover Story &amp; Dosti</button>
+      <button type="button" class="nav-tab" data-tab="tab-bos">3. Hidden BOS &amp; Cross-Border</button>
+      <button type="button" class="nav-tab" data-tab="tab-5d">4. 5D, Reverse 5D &amp; Squad SOP</button>
+      <button type="button" class="nav-tab" data-tab="tab-counter">5. 28 Double-Cross Signals &amp; Meet</button>
+      <button type="button" class="nav-tab" data-tab="tab-manuals">6. Complete Training Manuals</button>
+      <button type="button" class="nav-tab" data-tab="tab-lab">7. Field Lab (12 Scenarios)</button>
+      <button type="button" class="nav-tab" data-tab="tab-cheatsheet">8. Jawan Pocket Cheat-Sheet</button>
     </div>
   </nav>
 
@@ -473,8 +498,8 @@
     <section id="tab-sources" class="tab-panel active">
       <div class="section-banner">
         <div>
-          <h1 class="banner-title">1. Shahar Mein Source banana, Proximity, Reliability &amp; Spot Training</h1>
-          <p class="banner-sub">Bank/Hawala, Mobile/SIM shop, Tea shop, Hospital, aur Mall mein source kaise chunें, kaise banayein, proximity aur reliability kaise parakhein, aur chhipe dushman civilians ko kaise pehchanein.</p>
+          <h1 class="banner-title">1. Shahar Mein Source Banana, Proximity, Reliability &amp; 12 Mukhya Spots</h1>
+          <p class="banner-sub">Chai, Mobile/SIM, Chemist, Barber, Bank/Hawala, Hospital/Mall, Railway Station, Hotel/Lodge, Courier/Parcel Office, Auto/Taxi Stand, Cyber Cafe/Print Shop, aur Kirana/Mandi ke 12 spots par 6 TQ aur 6 Pitches.</p>
         </div>
         <span class="badge b-emerald">HUMINT SOURCE OPS • ROMAN HINDI</span>
       </div>
@@ -482,7 +507,7 @@
       <div class="grid-2">
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">A. Shahar Ke 5 Mukhya Spot (Tap Karke Seekhein)</div>
+            <div class="card-ttl">A. Shahar Ke Mukhya Spots (Tap Karke 6 TQ + 6 Pitch Dekhein)</div>
             <span class="badge b-cyan" id="activeSpotBadge">SPOT: BANK &amp; HAWALA</span>
           </div>
 
@@ -493,7 +518,7 @@
             <select id="citySectorSelect" class="fs">
               <option value="Bangalore Shahar (Market, Tech/Transport Hub, Tea Stalls, Clinics)">Bangalore Shahar (Market, Transport Hub, Tea Stalls, Clinics)</option>
               <option value="Bombay Shahar (Bazaar, Hawala Lane, Station/Port Belt, Chawl/Mall)">Bombay Shahar (Bazaar, Hawala Lane, Station/Port Belt, Chawl/Mall)</option>
-              <option value="Any Other Shahar (Border Transit / Metro / Mandi)">Any Other Shahar (Border Transit / Metro / Mandi)</option>
+              <option value="Kolkata / Sector-5 / Border Transit Belt">Kolkata / Sector-5 / Border Transit Belt</option>
             </select>
           </div>
 
@@ -501,15 +526,15 @@
             <div>
               <label class="fl" for="proximityLevelSelect">Source Proximity (Pahunch / Nazdeeki)</label>
               <select id="proximityLevelSelect" class="fs">
-                <option value="P1 — Direct Access (Khud kaam/counter/billing/register par)">P1 — Direct Access (Khud kaam/counter/billing/register par)</option>
-                <option value="P2 — Routine Spot Presence (Roz wahi dukaan/chai/hospital mein)">P2 — Routine Spot Presence (Roz wahi dukaan/chai/hospital mein)</option>
-                <option value="P3 — Secondary / Suni-Sunayi (Doosre staff ya padosi se info)">P3 — Secondary / Suni-Sunayi (Doosre staff ya padosi se info)</option>
+                <option value="P1 — Direct Access (Dukaan malik / counter / billing / register par)">P1 — Direct Access (Dukaan malik / counter / billing / register par)</option>
+                <option value="P2 — Routine Spot Presence (Senior staff / roz wahi chai-barber-hospital mein)">P2 — Routine Spot Presence (Senior staff / roz wahi chai-barber-hospital mein)</option>
+                <option value="P3 — Secondary / Suni-Sunayi (Temporary worker / padosi — kam bharosa)">P3 — Secondary / Suni-Sunayi (Temporary worker / padosi — kam bharosa)</option>
               </select>
             </div>
             <div>
               <label class="fl" for="reliabilityGradeSelect">Source Reliability &amp; Info Rating (A-F / 1-6)</label>
               <select id="reliabilityGradeSelect" class="fs">
-                <option value="A1 — Completely Reliable + Confirmed Fact">A1 — Completely Reliable + Confirmed Fact</option>
+                <option value="A1 — Completely Reliable + Confirmed Fact (2 Independent Sources)">A1 — Completely Reliable + Confirmed Fact (2 Independent Sources)</option>
                 <option value="B2 — Usually Reliable + Probably True">B2 — Usually Reliable + Probably True</option>
                 <option value="C3 — Fairly Reliable + Possibly True">C3 — Fairly Reliable + Possibly True</option>
                 <option value="D4 / E5 — Doubtful / Unreliable (Double-Cross Risk)">D4 / E5 — Doubtful / Unreliable (Double-Cross Risk)</option>
@@ -517,41 +542,109 @@
             </div>
           </div>
 
-          <div class="fl">Source Chunne Ke Sanket (Tap Karke Check Karein)</div>
+          <div class="fl">Hierarchy of Contact &amp; Source Traits (Tap Karke Check Karein)</div>
           <div class="chip-wrap" id="sourceTraitChips">
-            <span class="q-chip selected" data-trait="Roz ka kaam aur natural aana-jaana">Roz Ka Kaam &amp; Aana-Jaana</span>
-            <span class="q-chip selected" data-trait="Chhipe dushman civilians ki aadat aur chehre pehchanne ki kshamta">Chhipe Civilians Ki Pehchan</span>
-            <span class="q-chip" data-trait="Paisa/SIM/parcel/patient ki abnormal entry dekhta hai">Abnormal Entry Dekhta Hai</span>
-            <span class="q-chip warn-chip" data-trait="Zyada paisa maangta hai ya jaldbazi dikhata hai">Zyada Paisa / Jaldbazi (Risk)</span>
+            <span class="q-chip selected" data-trait="First Choice: Shop Owner (Stable + High Intel)">1st Choice: Shop Owner</span>
+            <span class="q-chip selected" data-trait="Second Choice: Senior Employee (High Access)">2nd Choice: Senior Staff</span>
+            <span class="q-chip" data-trait="Chhipe dushman civilians aur abnormal entry pehchanta hai">Chhipe Civilians Pehchan</span>
+            <span class="q-chip warn-chip" data-trait="Avoid: Temporary laborer / bachcha ya zyada paisa maangne wala">Avoid: Temp / Lalchi Risk</span>
           </div>
 
-          <button type="button" class="btn btn-emerald btn-block" id="generateSourceGuideBtn">SOURCE CREATION &amp; HANDLING GUIDE DIKHAEIN</button>
+          <button type="button" class="btn btn-emerald btn-block" id="generateSourceGuideBtn">SPOT TQ, 6 PITCHES &amp; HANDLING CARD DIKHAEIN</button>
         </div>
 
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">B. Jawan Ke Liye Source Creation &amp; Spot Training Card</div>
-            <span class="badge b-amber">STEP-BY-STEP</span>
+            <div class="card-ttl">B. Spot Training Card: 6 Tactical Questions &amp; 6 Pitch Levels</div>
+            <span class="badge b-amber">QUIET LEDGER DRILL</span>
           </div>
-          <div class="verdict-box safe" id="sourceVerdictBanner">PROXIMITY &amp; RELIABILITY CHECK: Direct access + verified facts ko sabse upar rakhein.</div>
+          <div class="verdict-box safe" id="sourceVerdictBanner">HIERARCHY RULE: 1st Choice Shop Owner | 2nd Choice Senior Employee | Avoid Temp Labor/Children</div>
           <div class="result-stack" id="sourceTrainingOutput"></div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 2: HIDDEN ASYMMETRIC BOS IN CITY & CROSS-BORDER LEADS -->
-    <section id="tab-bos" class="tab-panel">
-      <div class="section-banner">
+    <!-- TAB 2: HOW TO APPROACH, BEFRIEND, CREATE SOURCE & BUILD COVER STORY -->
+    <section id="tab-approach" class="tab-panel">
+      <div class="section-banner" style="border-color: rgba(6, 182, 212, 0.5);">
         <div>
-          <h1 class="banner-title">2. Shahar Mein Chhipe Asymmetric Enemy Ke BOS &amp; Cross-Border Leads</h1>
-          <p class="banner-sub">Command &amp; Control, ISR, Tactics &amp; Maneuver, Mobility &amp; Counter-Mobility, Firepower, Logistics, Counter-Intel, Counter-Surveillance aur Counter-Recon — sab source se kaise pakdein.</p>
+          <h1 class="banner-title" style="color: #67e8f9;">2. Source Ko Approach Karna, Dosti (Befriending), Cover Story &amp; Source Creation</h1>
+          <p class="banner-sub">Kisi bhi anjaan vyakti ke paas kaise jayein, pakki Cover Story kaise banayein, bina shaq paida kiye dosti kaise badhayein, Elicitation kaise karein, aur "Willing Asset" kaise taiyaar karein.</p>
         </div>
-        <span class="badge b-cyan">ALL BOS ELEMENTS</span>
+        <span class="badge b-cyan">RECRUITMENT TRADECRAFT</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. Cover Story Builder (Spot Ke Hisab Se Pakka Parda Banayein)</div>
+            <span class="badge b-emerald">THE "BORING" RULE</span>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="coverSpotSelect">Target Jagah Chunein</label>
+            <select id="coverSpotSelect" class="fs">
+              <option value="tea">1. Chai Ki Dukaan (Roadside Tea Stall)</option>
+              <option value="mobile">2. Mobile Repair / SIM Dukaan</option>
+              <option value="chemist">3. Chemist / Medicine Dukaan</option>
+              <option value="barber">4. Barber / Nayi Ki Dukaan</option>
+              <option value="bank">5. Bank / Hawala / Money Transfer Counter</option>
+              <option value="hospital">6. Hospital / Clinic / Pharmacy Gate</option>
+              <option value="mall">7. Mall / Shopping Complex / Parking</option>
+              <option value="railway">8. Railway Station / Bus Adda (Porter, Stall, Auto)</option>
+              <option value="hotel">9. Hotel / Lodge / Guest House (Reception &amp; Staff)</option>
+              <option value="courier">10. Courier / Parcel / Cargo Office</option>
+              <option value="auto_stand">11. Auto / Taxi / E-Rickshaw Stand &amp; Garage</option>
+              <option value="cyber_kirana">12. Cyber Cafe / Print Shop &amp; Mohalla Kirana Store</option>
+            </select>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="coverMotivationSelect">Source Ki Mukhya Kamzori / Motivation (Manual Sec 4B)</label>
+            <select id="coverMotivationSelect" class="fs">
+              <option value="money">1. Financial Inducement (Chhota Retainer / Consultancy / Extra Kamai)</option>
+              <option value="ego">2. Ego / Recognition ("Aap is gali ke sabse samajhdar/expert aadmi hain")</option>
+              <option value="security">3. Protection / Security ("Aapki dukaan ki safety hamari zimmedari")</option>
+              <option value="grievance">4. Personal Grievance / Nafrat (Ghalat logon ya extortion se pareshan)</option>
+              <option value="ideology">5. Deshbhakti / Mohalla Saaf Rakhna ("Ilake ko surakshit rakhna")</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-cyan btn-block" id="buildCoverBtn">COVER STORY, APPROACH SCRIPT &amp; BEFRIENDING PLAN BANAYEIN</button>
+
+          <div class="result-stack" id="coverBuilderOutput" style="margin-top: 12px;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl" style="color: #fcd34d;">B. Source Creation Ke 6 Pakke Kadam (Spotting → Recruiting)</div>
+          </div>
+          <div class="result-stack" id="recruitmentStepsStack"></div>
+        </div>
       </div>
 
       <div class="card">
         <div class="card-hdr">
-          <div class="card-ttl">A. Hidden BOS Element Chunein (Tap Karke Source Task &amp; Lead Dekhein)</div>
+          <div class="card-ttl">C. Cover Story Banane Ke 7 Golden Rules &amp; Befriending (Dosti) Secrets</div>
+          <span class="badge b-violet">FIELD SURVIVAL RULES</span>
+        </div>
+        <div class="grid-3" id="coverRulesGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: HIDDEN ASYMMETRIC BOS IN CITY & CROSS-BORDER LEADS -->
+    <section id="tab-bos" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">3. Shahar Mein Chhipe Asymmetric Enemy Ke BOS &amp; Cross-Border Leads</h1>
+          <p class="banner-sub">Dushman uniform nahi pehenta, par shahar ke andar chhupkar saare Battle Operating Systems (BOS) chalata hai. Har BOS ke 3 pakke indicators (Bangalore, Border &amp; Insider Templates) aur unhe source se todne ka tarika.</p>
+        </div>
+        <span class="badge b-cyan">ALL BOS + 3 INDICATORS EACH</span>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl">A. Hidden BOS Element Chunein (Tap Karke Indicators &amp; Cross-Border Link Dekhein)</div>
           <span class="badge b-violet" id="activeBosBadge">BOS: COMMAND &amp; CONTROL</span>
         </div>
         <div class="chip-wrap" id="bosChipsGrid"></div>
@@ -560,85 +653,124 @@
       <div class="grid-2">
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">B. Shahar Mein Chhipe BOS Ka Swaroop (Kaise Kaam Karta Hai)</div>
+            <div class="card-ttl">B. Shahar Mein Chhipe BOS Ka Swaroop &amp; 3 Observable Markers</div>
           </div>
           <div class="result-stack" id="bosDetailOutput"></div>
         </div>
 
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">C. Source Ko Kya Puchhein &amp; Cross-Border Link Kaise Jodein</div>
+            <div class="card-ttl">C. Adversary Activity Cycle (4 Stages) &amp; Cross-Border Projection</div>
           </div>
           <div class="result-stack" id="bosSourceTaskOutput"></div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 3: 5D, REVERSE 5D & CALCUTTA / BANGALORE CLASS DOCTRINE -->
+    <!-- TAB 4: 5D, REVERSE 5D, SQUAD 2-2-2 SOP & HAND SIGNALS -->
     <section id="tab-5d" class="tab-panel">
       <div class="section-banner">
         <div>
-          <h1 class="banner-title">3. 5D, Reverse 5D &amp; Humari Class Ke Sabhi Siddhant (Roman Hindi)</h1>
-          <p class="banner-sub">Detect, Deter, Deny, Deliver, Destroy aur Reverse 5D ko source operations, covert civilians, hawala/SIM/parcel/hospital/mall/chai dukaan aur BOS todne mein kaise lagayein.</p>
+          <h1 class="banner-title">4. 5D, Reverse 5D, 2-2-2 Squad Formation &amp; Silent Hand Signals</h1>
+          <p class="banner-sub">Detect, Deter, Deny, Deliver, Destroy; Reverse 5D (Red-5D Enemy Thinking); 6-Jawan Squad (Lead Alpha, Bridge Bravo, Shield Charlie); aur Silent Hand/Code Signals.</p>
         </div>
-        <span class="badge b-violet">5D + REVERSE 5D</span>
+        <span class="badge b-violet">5D + REVERSE 5D + SQUAD SOP</span>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 14px;">
+        <div class="m-box" style="border-color: rgba(6, 182, 212, 0.5);">
+          <div class="m-lbl" style="color: #67e8f9;">1. LEAD ALPHA (Spotters — 2 Jawans)</div>
+          <div class="m-val">Kaam: Target zone mein pehle ghusna, 5-10 meter door aam grahak bankar rukna, sabse talkative/vulnerable dukandaar ya customer ko spot karna. Agar >4 customers hain toh Abort signal dena.</div>
+        </div>
+        <div class="m-box" style="border-color: rgba(16, 185, 129, 0.5);">
+          <div class="m-lbl" style="color: #6ee7b7;">2. BRIDGE BRAVO (Talkers — 2 Jawans)</div>
+          <div class="m-val">Kaam: Primary "Face". Jawan-1 small talk (mausam, traffic, bhav) shuru karta hai; Jawan-2 body language dekhkar Cover Story, Tactical Questioning aur Pitch chalata hai.</div>
+        </div>
+        <div class="m-box" style="border-color: rgba(239, 68, 68, 0.5);">
+          <div class="m-lbl" style="color: #fca5a5;">3. SHIELD CHARLIE (Protection — 2 Jawans)</div>
+          <div class="m-val">Kaam: Counter-Surveillance &amp; Extraction. 5 min pehle area clear karna. Ek jawan dukaan ke gate/mirror node par, doosra 10m door sadak ke paar 360° tail/police watch par.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl" style="color: #fcd34d;">Silent Visual &amp; Roman Hindi Code Signals (Field Mein No Military Jargon)</div>
+          <span class="badge b-crimson">EMERGENCY BURN PROTOCOL</span>
+        </div>
+        <div class="grid-4" style="margin-bottom: 10px;">
+          <div class="m-box" style="border-color: rgba(245,158,11,0.5);">
+            <div class="m-lbl">YELLOW ALERT (Cap / Ear Touch)</div>
+            <div class="m-val">Ishaara: Topi theek karna ya kaan chhuna.\nMatlab: Surveillance dikhi! Pitch rokein, boring cover story par aa jayein.</div>
+          </div>
+          <div class="m-box" style="border-color: rgba(239,68,68,0.6);">
+            <div class="m-lbl" style="color:#fca5a5;">RED ALERT (Back of Neck Touch)</div>
+            <div class="m-val">Ishaara: Gardan ke peeche haath rakhna.\nMatlab: Turant khatra (Police/Hostile)! Mission abort karein aur alag-alag niklein.</div>
+          </div>
+          <div class="m-box" style="border-color: rgba(16,185,129,0.5);">
+            <div class="m-lbl" style="color:#6ee7b7;">GREEN LIGHT (Watch Check)</div>
+            <div class="m-val">Ishaara: Kalai ki ghadi dekhna.\nMatlab: Area saaf hai, koi tail nahi. Pitch shuru karein.</div>
+          </div>
+          <div class="m-box" style="border-color: rgba(6,182,212,0.5);">
+            <div class="m-lbl" style="color:#67e8f9;">ROMAN HINDI VOICE CODES</div>
+            <div class="m-val">"Chai thandi hai" = Source bekaar hai.\n"Chai meethi hai" = Source taiyaar/achha hai.\nArms Crossed = Contact Made (Follow-up log).</div>
+          </div>
+        </div>
+        <div class="r-block crimson">
+          <div class="r-title" style="color:#fca5a5;">Emergency "Burn" Protocol (Agar Source Police Bulaye Ya Shor Machaye)</div>
+          <div class="r-body">1. Bridge Bravo turant "Confused Tourist/Customer" ban jaye: "Maaf karna bhaiya, shayad galatfehmi hui, hum toh bas kamra/rasta puchh rahe the."\n2. Shield Charlie door koi bhaari cheez girakar ya zor se doosra sawal puchhkar "Distraction" paida kare.\n3. Lead Alpha aur Shield Charlie kabhi khud ko Bravo ka saathi na dikhayein (Compartmentation). 200 meter ke andar regroup na karein.</div>
+        </div>
       </div>
 
       <div class="grid-2">
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">A. 5D (Aage Se: Detect → Deter → Deny → Deliver → Destroy)</div>
+            <div class="card-ttl">A. 5D (Detect → Deter → Deny → Deliver → Destroy)</div>
           </div>
           <div class="result-stack" id="forward5dList"></div>
         </div>
 
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">B. Reverse 5D (Peeche Se: Destroy → Deliver → Deny → Deter → Detect)</div>
+            <div class="card-ttl">B. Reverse 5D (Red-5D Enemy Thinking &amp; Backward Planning)</div>
           </div>
           <div class="result-stack" id="reverse5dList"></div>
         </div>
       </div>
-
-      <div class="card">
-        <div class="card-hdr">
-          <div class="card-ttl">C. Calcutta &amp; Bangalore Class Ke Mukhya Points (Jawan Summary)</div>
-          <span class="badge b-emerald">COMPLETE CLASS RECAP</span>
-        </div>
-        <div class="grid-3" id="classRecapGrid"></div>
-      </div>
     </section>
 
-    <!-- TAB 4: COUNTER-DOUBLE-CROSS, COUNTER-SURVEILLANCE & MEET TAB -->
+    <!-- TAB 5: 28 DOUBLE-CROSS SIGNALS & COUNTER-SURVEILLANCE MEET TAB -->
     <section id="tab-counter" class="tab-panel">
       <div class="section-banner" style="border-color: rgba(239, 68, 68, 0.5);">
         <div>
-          <h1 class="banner-title" style="color: #fca5a5;">4. Double-Cross Rokna, Counter-Surveillance &amp; Source/Meet Tab</h1>
-          <p class="banner-sub">Kaise pata chale ki source dhokha de raha hai ya dushman ke haath mein khel raha hai? Meet se pehle aur meet ke dauran source aur handler par nazar kaise rakhein?</p>
+          <h1 class="banner-title" style="color: #fca5a5;">5. Double-Cross Pehchanne Ke 28 Pakke Sanket &amp; Counter-Surveillance Meet Tab</h1>
+          <p class="banner-sub">Kaise pata chale ki source ne humse gaddari ki hai, dushman se mil gaya hai, ya double agent ban gaya hai? Neeche diye gaye 28 sanketon par tap karke live Double-Cross Risk Score nikalein.</p>
         </div>
-        <span class="badge b-crimson">ANTI-DOUBLE-CROSS</span>
+        <span class="badge b-crimson">28 DOUBLE-CROSS INDICATORS</span>
       </div>
 
       <div class="grid-2">
         <div class="card" style="border-color: rgba(239, 68, 68, 0.45);">
           <div class="card-hdr">
-            <div class="card-ttl" style="color: #fca5a5;">A. Double-Cross Check &amp; Counter-Surveillance Tab</div>
+            <div class="card-ttl" style="color: #fca5a5;">A. Live Double-Cross Analyzer &amp; Counter-Surveillance Log</div>
+            <button type="button" class="btn btn-slate btn-sm" id="resetDcBtn">Reset Checks</button>
           </div>
 
-          <div class="fl">Source Ke Sanket Chunein (Risk Score Khud Calculate Hoga)</div>
-          <div class="chip-wrap" id="doubleCrossChips">
-            <span class="q-chip warn-chip" data-risk="25" data-flag="Kahani badalti hai ya waqt/jagah mein jhoot bolta hai">Kahani / Waqt Badalna (+25)</span>
-            <span class="q-chip warn-chip" data-risk="25" data-flag="Achanak bhaari paisa maangta hai ya baar-baar advance chahta hai">Achanak Paisa / Advance (+25)</span>
-            <span class="q-chip warn-chip" data-risk="20" data-flag="Meet ke aas-paas anjaan bike/scooter/vyakti chakkar kaat raha hai">Meet Ke Aas-Paas Shadow (+20)</span>
-            <span class="q-chip warn-chip" data-risk="20" data-flag="Sirf wohi info deta hai jo hamare haq mein dikhti hai (bait)">Sirf Bait / Meethi Info (+20)</span>
-            <span class="q-chip" data-risk="-15" data-flag="Counter-surveillance team ne meet area clean aur safe confirm kiya">Counter-Surv Clean (-15)</span>
-          </div>
-
-          <div class="verdict-box" id="riskScoreBanner">DOUBLE-CROSS RISK: 0% — LOW RISK (Monitor Jari Rakhein)</div>
+          <div class="verdict-box safe" id="riskScoreBanner">DOUBLE-CROSS RISK: 0% (0/28 Signals) — LOW RISK (Monitor &amp; Cross-Check Jari Rakhein)</div>
 
           <div class="fg">
-            <label class="fl" for="meetSpotInput">Meet Jagah &amp; Cover (Jaise: Chai ki Dukaan / Busy Market / Mall Parking)</label>
-            <input type="text" id="meetSpotInput" class="fi" value="Chai ki dukaan ke peeche wala corner — 2 counter-surveillance jawans aas-paas" />
+            <label class="fl" for="dcCategoryFilter">Category Filter (28 Signals Dekhne Ke Liye)</label>
+            <select id="dcCategoryFilter" class="fs">
+              <option value="ALL">Sabhi 28 Double-Cross Sanket Dikhaein (1 to 28)</option>
+              <option value="INFO">Category 1: Khabar &amp; Kahani Mein Gadbad (Signals 1–7)</option>
+              <option value="MONEY">Category 2: Paisa, Achanak Ameeri &amp; Lalach (Signals 8–13)</option>
+              <option value="MEET">Category 3: Meet Jagah, Waqt &amp; Surveillance Trap (Signals 14–21)</option>
+              <option value="BEHAVIOR">Category 4: Vyavahar, Phone &amp; Enemy Collaboration (Signals 22–28)</option>
+            </select>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="meetSpotInput">Meet Jagah &amp; Counter-Surveillance Setup</label>
+            <input type="text" id="meetSpotInput" class="fi" value="Chai dukaan ke paas — 2 Counter-Surv jawans 30 min pehle se tainat" />
           </div>
 
           <div class="fg">
@@ -646,67 +778,185 @@
             <input type="text" id="sourceCodeInput" class="fi mono" value="SRC-BLR-04 (Mobile/SIM Counter)" />
           </div>
 
-          <button type="button" class="btn btn-crimson btn-block" id="logMeetCheckBtn">MEET &amp; COUNTER-SURVEILLANCE CHECK LOG KAREIN</button>
+          <button type="button" class="btn btn-crimson btn-block" id="logMeetCheckBtn">MEET &amp; DOUBLE-CROSS AUDIT LOG KAREIN</button>
+
+          <div class="r-block amber" style="margin-top: 12px;">
+            <div class="r-title" style="color: #fcd34d;">Source Pakadne Ke 5 Testing Traps (Bina Source Ko Bataye)</div>
+            <div class="r-body">1. Barium Meal / Canary Trap: Source ko ek aisi nakli par khaas baat batayein jo kisi aur ko nahi pata. Agar woh baat dushman ki harkat ya market mein dikhe, toh source pakka gaddar hai.
+2. Two-Source Rule: Ek source ki khabar ko kabhi akele sach na maanein—doosre azaad source ya CCTV/OSINT se milayein.
+3. Reverse Check: Purani confirm hui baat dobara puchhein—jhoota source apni hi purani detail bhool jata hai.
+4. Pre-Meet Sweep: Meet se 30-45 min pehle Shield Charlie area mein baithkar dekhe ki source ke aane se pehle kaun-kaun wahan aakar position leta hai.
+5. Exit Tail Check: Meet khatam hone ke baad source kahan jata hai aur kisse milta hai—is par 15 min tak peeche se nazar rakhein.</div>
+          </div>
+
+          <div class="log-stream" id="meetLogStream" style="margin-top: 10px;"></div>
         </div>
 
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl" style="color: #fcd34d;">B. Source &amp; Handler Meet Niyam + Field Log</div>
+            <div class="card-ttl" style="color: #fca5a5;">B. 28 Pakke Tarike: Source Ne Gaddari Ki Ya Dushman Se Mila Hai (Tap To Select)</div>
+            <span class="badge b-crimson" id="dcCountBadge">0 SELECTED</span>
           </div>
-          <div class="result-stack" style="margin-bottom: 10px;">
-            <div class="r-block crimson">
-              <div class="r-title" style="color: #fca5a5;">1. Double-Cross Pehchanne Ke 4 Pakke Tarike</div>
-              <div class="r-body">- Cross-check: Ek hi baat alag waqt aur alag source/spot se milayein.
-- Trap test: Chhoti "controlled" lead dekar dekhein ki dushman wahi react karta hai ya nahi.
-- Behavior watch: Meet se pehle source ka ghabrana, phone chhupana, ya achanak mehenga kharch karna.
-- Counter-surveillance tab: Meet se 30 min pehle aur meet ke dauran 2 jawans door se source aur aas-paas ke logon par nazar rakhein.</div>
-            </div>
-            <div class="r-block emerald">
-              <div class="r-title" style="color: #6ee7b7;">2. Meet Suraksha Niyam (Jawan &amp; Handler)</div>
-              <div class="r-body">- Kabhi ek hi jagah, ek hi time par baar-baar meet na karein.
-- Handler ka asli naam, unit, ghar ya camp kabhi na khule.
-- Meeting se pehle aur baad mein counter-surveillance screen tail/spotter check kare.</div>
-            </div>
-          </div>
-          <div class="log-stream" id="meetLogStream"></div>
+          <div class="result-stack" id="dc28List" style="max-height: 760px; overflow-y: auto; padding-right: 4px;"></div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 5: JAWAN FIELD LAB & SELF-CHECK DRILL -->
+    <!-- TAB 6: COMPLETE TRAINING MANUALS IN ROMAN HINDI -->
+    <section id="tab-manuals" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">6. Humare Sabhi Training Manuals Ka Poora Saar (Roman Hindi • Zero Internet)</h1>
+          <p class="banner-sub">Exercise QUIET LEDGER SOP, Field Scenarios, Bangalore-Border Action Template (30 Process Points), Baguihati Red-5D Assessment, aur 5D/Reverse-5D Integrated Manual ke sabhi siddhant.</p>
+        </div>
+        <span class="badge b-emerald">ALL MANUALS INCLUDED</span>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl">Manual Chunein (Tap Karke Poora Roman Hindi Module Padhein)</div>
+        </div>
+        <div class="chip-wrap" id="manualChipsWrap"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl" id="activeManualTitle">MANUAL 1: EXERCISE QUIET LEDGER — FIELD SOP &amp; 4-PHASE CYCLE</div>
+          <span class="badge b-cyan">JAWAN REFERENCE</span>
+        </div>
+        <div class="result-stack" id="manualContentOutput"></div>
+      </div>
+    </section>
+
+    <!-- TAB 7: JAWAN FIELD LAB, SCENARIO DRILLS & DEBRIEF FORM -->
     <section id="tab-lab" class="tab-panel">
       <div class="section-banner">
         <div>
-          <h1 class="banner-title">5. Jawan Field Lab — Shahar Scenario Practice &amp; Drill</h1>
-          <p class="banner-sub">Apne aap ko parakhein: kisi bhi shahar ke scene par sahi source spot, BOS, 5D/Reverse-5D, aur counter-surveillance kadam chunें.</p>
+          <h1 class="banner-title">7. Jawan Field Lab — 12 Shahar Scenario Drills &amp; Debriefing Form (IDF)</h1>
+          <p class="banner-sub">Shahar ke 12 practical scenarios (Railway, Hotel/Lodge, Courier, Hawala, Chemist, Mobile, Chai, Barber, Double-Cross, Emergency Burn) par drill karein aur Safe House IDF taiyaar karein.</p>
         </div>
-        <span class="badge b-amber">ZERO INTERNET DRILL</span>
+        <span class="badge b-amber">DRILL + SAFE HOUSE DEBRIEF</span>
       </div>
 
       <div class="grid-2">
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">A. Scenario Drill Selector</div>
+            <div class="card-ttl">A. Shahar Scenario Drill (12 Practical Cases)</div>
             <button type="button" class="btn btn-cyan btn-sm" id="nextScenarioBtn">Agla Scenario</button>
           </div>
           <div class="r-block amber" style="margin-bottom: 10px;">
-            <div class="r-title" style="color: #fcd34d;" id="scenarioTitleLbl">SCENARIO #1: MOBILE / SIM DUKAAN</div>
-            <div class="r-body" id="scenarioDescLbl">Ek mobile aur SIM dukaan mein roz ek hi vyakti naye prepaid SIM aur sasta phone cash mein leta hai, par apni asli ID ya local pata nahi batata. Jawan ko kya karna chahiye?</div>
+            <div class="r-title" style="color: #fcd34d;" id="scenarioTitleLbl">SCENARIO #1</div>
+            <div class="r-body" id="scenarioDescLbl"></div>
           </div>
 
           <div class="fg">
-            <label class="fl" for="jawanActionInput">Jawan Ka Kadam (Apne Shabdon Mein Likhein — Optional)</label>
-            <input type="text" id="jawanActionInput" class="fi" placeholder="Jaise: Dukandaar ko source banayein, SIM record dekhein, counter-surv lagayein..." />
+            <label class="fl" for="jawanActionInput">Jawan Ka Kadam (Cover Story, Spot, BOS, 5D &amp; Counter-Surv)</label>
+            <input type="text" id="jawanActionInput" class="fi" placeholder="Apna jawab yahan likhein..." />
           </div>
 
           <button type="button" class="btn btn-emerald btn-block" id="checkScenarioBtn">DRILL JAWAB CHECK KAREIN</button>
+
+          <div class="result-stack" id="scenarioAnswerOutput" style="margin-top: 10px;"></div>
         </div>
 
         <div class="card">
           <div class="card-hdr">
-            <div class="card-ttl">B. Ideal Jawan Response &amp; Doctrine Breakdown</div>
+            <div class="card-ttl" style="color: #67e8f9;">B. Safe House Intelligence Debriefing Form (IDF — No Field Paper!)</div>
+            <span class="badge b-crimson">MEMORIZE IN FIELD</span>
           </div>
-          <div class="result-stack" id="scenarioAnswerOutput"></div>
+          <div class="fg">
+            <label class="fl" for="idfNodeInput">1. Node Type &amp; Target Alias (Jaise: Chai Stall — 'Kaka' / Mobile Owner)</label>
+            <input type="text" id="idfNodeInput" class="fi" value="Mobile/SIM Shop — 'Raju Bhai' (Age ~38, Left hand scar)" />
+          </div>
+          <div class="fg">
+            <label class="fl" for="idfCoverCheck">2. Kya Cover Story Par Yakin Kiya Gaya &amp; 3 Khaas Intel Kya Mili?</label>
+            <textarea id="idfCoverCheck" class="ft" rows="3">Haan, IT support bulk recharge cover par yakin kiya. 3 baatein: (1) Har Friday 2 naye cash SIM bikte hain, (2) Ek ladka sasta keypad phone maangta hai, (3) Sham 6 baje corner chai dukaan par milte hain.</textarea>
+          </div>
+          <div class="grid-2" style="gap: 8px; margin-bottom: 10px;">
+            <div>
+              <label class="fl" for="idfRelScore">3. Source Reliability (1-10) &amp; Double-Agent Risk</label>
+              <input type="text" id="idfRelScore" class="fi mono" value="7/10 — Low Double-Agent Risk" />
+            </div>
+            <div>
+              <label class="fl" for="idfIncentive">4. Agli Meet Signal &amp; Incentive</label>
+              <input type="text" id="idfIncentive" class="fi" value="Next Tue 1630h • Chai meethi hai • Small consultancy" />
+            </div>
+          </div>
+          <button type="button" class="btn btn-violet btn-block" id="generateIdfBtn">DEBRIEF SUMMARY LOG GENERATE KAREIN</button>
+          <div class="result-stack" id="idfOutputBox" style="margin-top: 10px;"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TAB 8: JAWAN POCKET CHEAT-SHEET (COPY-READY / PRINTABLE) -->
+    <section id="tab-cheatsheet" class="tab-panel">
+      <div class="section-banner" style="border-color: rgba(16, 185, 129, 0.55);">
+        <div>
+          <h1 class="banner-title" style="color: #6ee7b7;">8. Jawan Pocket Cheat-Sheet — Field Mein Yaad Rakhne Wala Ek-Page Saar</h1>
+          <p class="banner-sub">Operation par nikalne se pehle Safe House mein padhne aur dimaag mein baithane ke liye (Field mein kabhi kagaz na le jayein!). Ek tap mein poora cheat-sheet copy karein.</p>
+        </div>
+        <button type="button" class="btn btn-emerald" id="copyCheatSheetBtn">COPY CHEAT-SHEET TEXT</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. 2-2-2 Squad, Hand Signals &amp; Voice Codes</div>
+            <span class="badge b-cyan">QUICK RECALL</span>
+          </div>
+          <div class="result-stack">
+            <div class="r-block cyan">
+              <div class="r-title">2-2-2 Squad Split (6 Jawans)</div>
+              <div class="r-body">• Lead Alpha (2 Spotters): 5-10m door aam grahak bankar talkative target chunte hain. >4 grahak = Abort.
+• Bridge Bravo (2 Talkers): Primary Face. Ek small talk, doosra TQ aur Pitch.
+• Shield Charlie (2 Protectors): 5 min pehle area sweep, mirror node &amp; 10m door 360° police/tail watch.</div>
+            </div>
+            <div class="r-block amber">
+              <div class="r-title" style="color:#fcd34d;">Silent Hand &amp; Voice Signals</div>
+              <div class="r-body">• Kalai ki Ghadi Dekhna = GREEN LIGHT (Area safe, pitch shuru karein).
+• Topi / Kaan Chhuna = YELLOW ALERT (Surveillance dikhi, boring cover par aayein).
+• Gardan Ke Peeche Haath = RED ALERT (Khatra! Turant mission abort, alag-alag niklein).
+• "Chai thandi hai" = Source bekaar | "Chai meethi hai" = Source achha/taiyaar.</div>
+            </div>
+            <div class="r-block crimson">
+              <div class="r-title" style="color:#fca5a5;">Emergency "Burn" Protocol (Agar Shor Mache)</div>
+              <div class="r-body">1. Bravo turant "Confused Customer/Tourist" bane ("Maaf karna bhaiya, galatfehmi hui...").
+2. Charlie door koi saaman girakar ya zor se doosra sawal puchhkar Distraction kare.
+3. Alpha aur Charlie bilkul anjaan bane rahein. 200m ke andar regroup na karein.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl" style="color:#fcd34d;">B. 5 Golden ROE, 5D / Reverse-5D &amp; Anti-Double-Cross</div>
+            <span class="badge b-emerald">ZERO FIELD PAPER</span>
+          </div>
+          <div class="result-stack">
+            <div class="r-block emerald">
+              <div class="r-title" style="color:#6ee7b7;">5 Golden Rules of Engagement (ROE)</div>
+              <div class="r-body">1. Compartmentation: Ek team pakdi jaye toh doosri team pehchan na dikhaye.
+2. Zero Field Paper: Koi diary, note ya map jeb mein nahi—sab Safe House mein likhein.
+3. The "Boring" Rule: Shaq hote hi sadharan kamra/recharge/survey cover par aa jayein.
+4. Willing Asset Only: Civil phase mein dhamki nahi—dosti, izzat, suraksha ya consultancy se jodein.
+5. Contact Hierarchy: 1st Shop Owner → 2nd Senior Staff → Avoid Temp Labor/Children.</div>
+            </div>
+            <div class="r-block violet">
+              <div class="r-title" style="color:#c4b5fd;">5D &amp; Reverse-5D Ek Line Mein</div>
+              <div class="r-body">• Forward 5D: Detect (Source/Spot) → Deter (Nazar/Dabav) → Deny (SIM/Cash/Room band) → Deliver (2-Source verified intel) → Destroy (Lawful neutralization).
+• Reverse 5D: Pehle sochein dushman hum par 5D kaise chalayega (Red-5D), phir Destroy se Detect tak peeche plan karein.</div>
+            </div>
+            <div class="r-block crimson">
+              <div class="r-title" style="color:#fca5a5;">Top 6 Double-Cross Red Flags</div>
+              <div class="r-body">1. Meet jagah aakhiri minute par sunsaan gali mein badalna.
+2. Achanak naya mehenga phone/bike ya bhaari advance maangna.
+3. Purani kahani badalna ya baasi khabar dena.
+4. Barium Meal (nakli khaas baat) dushman/market mein leak hona.
+5. Meet ke dauran pocket mein phone recording ya sadak par ishaara.
+6. Doosre sources ya hamari team ke route/timing ke baare mein puchhna.</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -745,7 +995,7 @@
       tickClock();
 
       document.getElementById('offlineCheckBtn').addEventListener('click', () => {
-        notify('100% Offline Training App — Koi Internet Ya Bahari Server Nahi');
+        notify('100% Zero-Internet Offline App — Sabhi Manuals & Drills Phone/PC Mein Safe Hain');
       });
 
       document.querySelectorAll('.nav-tab').forEach(btn => {
@@ -758,59 +1008,280 @@
 
       document.getElementById('quickDrillBtn').addEventListener('click', () => {
         document.querySelector('.nav-tab[data-tab="tab-lab"]').click();
-        notify('Jawan Field Lab khul gaya');
+        notify('Jawan Field Lab & Debrief khul gaya');
       });
 
-      // TAB 1: 5 CITY SPOTS
+      // =========================================================
+      // TAB 1: 6 CITY SPOTS WITH FULL 6 TQ & 6 PITCHES FROM MANUAL
+      // =========================================================
       const CITY_SPOTS = [
         {
-          id: 'bank_hawala',
-          name: 'Bank & Hawala / Cash',
-          tag: 'TRANSACTIONS & FUNDS',
-          whoToPick: 'Cashier, clerk, trusted runner, ya hawala/money-transfer counter ka aam staff jo aane-jaane walon ko pehchanta hai.',
-          howToCreate: '1. Pehle aam baat-cheet aur bharosa banayein (bina shaq paida kiye).\n2. Source ka kaam aur roz ka routine aasan rakhein.\n3. Chhote, safe aur bina khatre wale sawalon se shuru karein.',
-          whatInfo: 'Achanak bade cash deposits/withdrawals, tukdon mein transfer, baar-baar ek hi agent/courier ka aana, aur cross-border/bahari shehar se aane wale paison ke patron.',
-          watchOut: 'Rule todne ya illegal kaam karne ke liye source ko kabhi majboor na karein; double-cross check zaroor karein.'
+          id: 'tea_shop',
+          name: 'Chai Ki Dukaan (Information Hub)',
+          tag: 'LOCAL GOSSIP & COVERT CIVILIANS',
+          cover: 'Outstation contractual workers jo paas mein sasta kiraye ka kamra dhoondh rahe hain.',
+          whoToPick: 'Chai dukaan ka malik (1st Choice) ya roz subah-shaam baithne wala purana local customer (2nd Choice).',
+          tqs: [
+            'Q1: "Bhaiya, yahan paas mein koi sasta kamra milega? Hum naye aaye hain."',
+            'Q2: "Yahan shaam ko zyada bheed hoti hai kya? Log safe feel karte hain?"',
+            'Q3: "Police ki patrolling yahan kaisi hai? Koi pareshani toh nahi?"',
+            'Q4: "Aapke paas toh poore area ki khabar rehti hogi, sabse purana banda kaun hai yahan?"',
+            'Q5: "Yahan koi naye log dikhte hain jo local nahi lagte?"',
+            'Q6: "Agar humein kuch zaroori jaanna ho toh kya hum aapke paas aa sakte hain?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aapka tajurba bahut hai, humein aise hi logon ki dosti chahiye."',
+            'Pitch 2: "Hum ek private firm mein hain, humein local information ke liye ek bharosemand banda chahiye."',
+            'Pitch 3: "Aap hamari madad karein, hum aapka khayal rakhenge." (Chhota incentive dikhayein)',
+            'Pitch 4: "Humein bas naye chehron par nazar rakhni hai, aap bas signal de dena."',
+            'Pitch 5: "Aapka naam secret rahega, bas humein updates chahiye."',
+            'Pitch 6: "Agli baar milte hain, yeh hamara number rakhiye Emergency ke liye."'
+          ],
+          watchOut: 'Mirror node (peeche ka darwaza) par Shield Charlie nazar rakhe. Agar source dare toh turant boring marketing survey cover par aa jayein.'
         },
         {
           id: 'mobile_sim',
-          name: 'Mobile & SIM Dukaan',
-          tag: 'COMMS & DROP PHONES',
-          whoToPick: 'Mobile repair technician, SIM activation/recharge counter ka staff, ya second-hand phone ka dukandaar.',
-          howToCreate: '1. Regular customer ya local jaankari ke zariye normal rishta banayein.\n2. Unhe sirf wahi dekhne ko kahein jo unki dukaan mein aam taur par hota hai.\n3. Unki suraksha aur pehchan puri tarah chhupi rakhein.',
-          whatInfo: 'Burner/drop phones, bar-bar naye SIM/recharge ke patterns, suspicious IMEI/repair requests, aur kaunse chehre naye numbers/devices le rahe hain.',
-          watchOut: 'Kisi bhi vyakti ka personal data galat tarike se nikalne ya qanoon todne ka pressure na dalein.'
+          name: 'Mobile & SIM Dukaan (Tech Node)',
+          tag: 'BURNER PHONES & DIGITAL PATTERNS',
+          cover: 'IT support staff jo ek chhote office ke liye bulk data-recharge deals dhoondh raha hai.',
+          whoToPick: 'Mobile dukaan ka malik ya SIM activation/repair karne wala senior technician.',
+          tqs: [
+            'Q1: "Bhaiya, is area mein network ka issue toh nahi hai?"',
+            'Q2: "Yahan sabse zyada log kaunsa SIM lete hain? Local ya bahar wale?"',
+            'Q3: "Koi foreign tourist ya naya banda aaya hai SIM lene haal hi mein?"',
+            'Q4: "Purane phones bechne wale log zyada aate hain kya?"',
+            'Q5: "Kya yahan koi specific app download karne wale log aate hain?"',
+            'Q6: "Aapka business kaisa chal raha hai? Humein bulk deals chahiye."'
+          ],
+          pitches: [
+            'Pitch 1: "Aap tech mein expert hain, humein aapki eyes chahiye digital movement par."',
+            'Pitch 2: "Hum security audit kar rahe hain, aapki help bahut valuable hogi."',
+            'Pitch 3: "Agar koi shakki (suspicious) banda SIM maange, toh humein alert kar dena."',
+            'Pitch 4: "Is madad ke liye hum aapko alag se Consultancy denge."',
+            'Pitch 5: "Dukaan ki safety hamari zimmedari, bas info share kijiye."',
+            'Pitch 6: "Aapka business badhega, hum aapke Silent Partner hain."'
+          ],
+          watchOut: 'Burner phones, cash SIM kharidne walon aur cross-border numbers par nazar; qanoon todne ka pressure kabhi na dalein.'
         },
         {
-          id: 'tea_shop',
-          name: 'Chai Ki Dukaan (Tea Stall)',
-          tag: 'COVERT CIVILIANS & CHAT',
-          whoToPick: 'Chai banane wala, safai/service ladka, ya subah-shaam wahi baithne wala aam local vyakti.',
-          howToCreate: '1. Chai peene ke normal bahane se aam chehre jaisa vyavahar rakhein.\n2. Chhipe dushman civilians ki baatcheet, time aur bhasha par dhyaan dilayein.\n3. Source ko "reporter" nahi, balki apni aas-paas ki aadat batane wala banayein.',
-          whatInfo: 'Kaunse ajnabi ya chhipe civilians roz ek hi waqt par milte hain, kaun naye log aaye, aur kaun surveillance ya meeting spot ko dekh raha hai.',
-          watchOut: 'Chai dukaan par lambi der tak baithkar ya baar-baar ek hi jagah jaakar apni khud ki pehchan na khulein.'
+          id: 'chemist',
+          name: 'Chemist / Medicine Shop (Logistics Node)',
+          tag: 'TRAUMA MEDS & WALK-IN INJURIES',
+          cover: 'Private security firm ke logistics coordinators jo corporate site ke first-aid kits setup kar rahe hain.',
+          whoToPick: 'Chemist shop ka malik ya senior compounder/billing clerk jo bulk orders aur walk-in patients dekhta hai.',
+          tqs: [
+            'Q1: "Kya aapke paas bulk orders aate hain trauma-kits ya heavy antibiotics ke liye local contractors se?"',
+            'Q2: "Is area mein koi aisa hai jo surgical sutures ya khoon rokne wali dawaiyan baar-baar leta ho?"',
+            'Q3: "Kya haal hi mein koi anjaan banda aaya hai jo bina hospital gaye zakhm (injury) ke liye dawai maang raha ho?"',
+            'Q4: "Kaunse local NGOs ya private groups aapke sabse bade emergency stock buyers hain?"',
+            'Q5: "Kya yahan dawaiyon ki chori ya zabardasti maangne (extortion) ka koi masla hai?"',
+            'Q6: "Aap apne regular suppliers ko kitni achhi tarah jaante hain jo yahan delivery dete hain?"'
+          ],
+          pitches: [
+            'Pitch 1: "Hum local health grid ka audit kar rahe hain. Aapki report hamare liye bahut zaroori hai."',
+            'Pitch 2: "Agar koi bulk mein emergency meds kharide, toh bas humein missed call dena. Baaki hum dekh lenge."',
+            'Pitch 3: "Aapki dukaan ki security hamari zimmedari hai. Badle mein humein bas shakki kharidaron par nazar chahiye."',
+            'Pitch 4: "Hum har mahine Consultancy Fee denge non-local orders ki list ke liye."',
+            'Pitch 5: "Kanoon ki chinta mat kijiye; hum woh rasta hain jo aapko har mushkil se bachayega."',
+            'Pitch 6: "Aap is ilake ke expert hain. Chaliye saath milkar is sector ko saaf rakhte hain."'
+          ],
+          watchOut: 'Bina hospital gaye zakhm ka ilaaj maangne wale log chhipe militant/criminal cadre ka sabse bada sanket hain.'
         },
         {
-          id: 'hospital',
-          name: 'Hospital & Clinic',
-          tag: 'INJURED / COVER / LOGISTICS',
-          whoToPick: 'Ward attendant, pharmacy/billing helper, ambulance/gate staff, ya OPD line ka niyamit staff.',
-          howToCreate: '1. Shant aur madadgar rawaiye se bharosa banayein.\n2. Sirf aam observation aur aane-jaane ke time/pattern par focus rakhein.\n3. Mareez ya staff ki privacy aur medical maryada ka dhyan rakhein.',
-          whatInfo: 'Achanak aaye unexplained zakhm/jalne ke maamle, cash payment karke turant nikalne wale log, ya fake/dubious attendant movements.',
-          watchOut: 'Emergency ya ilaaj mein kisi bhi tarah ki rukawat na dalein.'
+          id: 'barber',
+          name: 'Barber / Nayi Ki Dukaan (Observation Post)',
+          tag: 'LOCAL POWER PLAYERS & NEW MONEY',
+          cover: 'Paas ki tech firm ke naye employees jo mohalle ka mahaul aur suraksha samajhna chahte hain.',
+          whoToPick: 'Mukhya Nayi (Barber) jo ghanton tak logon ki baatein sunta hai aur har gali ke ladke ko pehchanta hai.',
+          tqs: [
+            'Q1: "Yahan ka sabse bada Bhai ya leader kaun hai jo aapke paas baal katwane aata hai?"',
+            'Q2: "Maine suna hai peeche wali galiyon mein kaafi tension rehti hai. Kya raat ko nikalna safe hai?"',
+            'Q3: "Kya shaam ko bagal wali chai ki dukaan par bahut bahar ke log dikhte hain?"',
+            'Q4: "Yahan ke kaunse ladke hain jinke paas achanak naya paisa ya nayi bikes aayi hain?"',
+            'Q5: "Jab log yahan baithte hain toh zyada shikayat kiski karte hain? Politics ki ya Police ki?"',
+            'Q6: "Kya paas mein koi aisa ghar ya flat hai jahan bahut se anjaan log aate-jaate hain?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aap in galiyon ki har baat sunte hain. Humein wahi Kaan chahiye apni firm ki safety ke liye."',
+            'Pitch 2: "Humein ek Street-Smart saathi chahiye. Aap is kaam ke liye bilkul fit hain."',
+            'Pitch 3: "Agar koi shakki banda pareshani ki baat kare, toh humein khabar dena. Yeh hamare beech rahega."',
+            'Pitch 4: "Hum aapki dukaan ki protection ka dhyan rakhenge aur updates ke liye retainer bhi denge."',
+            'Pitch 5: "Aap is gali ke Hub hain. Ghalat logon ko pehchanne mein hamari madad karein."',
+            'Pitch 6: "Yeh Emergency number rakhiye. Aapka ek phone, aur hum har masla solve kar denge."'
+          ],
+          watchOut: 'Achanak naya paisa/nayi bike wale ladke aur anjaan mehmaanon wale flat seedha C2 aur Logistics BOS dikhate hain.'
         },
         {
-          id: 'mall_market',
-          name: 'Mall, Mandi & Transit Hub',
-          tag: 'PARCELS, CROWDS & SURVEILLANCE',
-          whoToPick: 'Parking attendant, loading/parcel helper, security guard/staff, ya dukaan ka helper.',
-          howToCreate: '1. Bheed aur shor mein natural presence rakhein.\n2. Spotter aur counter-surveillance ke saath milkar kaam karein.\n3. Chhote-chhote cues (parcel, bag, time, route) ko jodne ki aadat dalein.',
-          whatInfo: 'Unclaimed bags/parcels, bheed mein peeche lagne wale counter-surveillance log, nakli/badli hui veshbhusha, aur nikalne ke raaste.',
-          watchOut: 'Bheed mein ghabrahat ya jaldbazi na dikhayein; hamesha safe exit/lane dekhein.'
+          id: 'bank_hawala',
+          name: 'Bank, Hawala & Money Transfer',
+          tag: 'TRANSACTIONS & CROSS-BORDER FUNDS',
+          cover: 'Chhote vyapari ya transport agent jo daily cash/payment transfer ke rules aur charges puchhne aaya hai.',
+          whoToPick: 'Cash counter clerk, hawala/money-transfer shop staff, ya market ka trusted collection runner.',
+          tqs: [
+            'Q1: "Bhaiya, yahan se doosre shahar ya border side ke vyapariyon ko payment bhejne ka sabse tez tarika kya hai?"',
+            'Q2: "Kya aajkal cash deposit ya transfer mein zyada bheed rehti hai?"',
+            'Q3: "Yahan kaunse bade agents hain jo roz bada cash jama ya nikalte hain?"',
+            'Q4: "Kya kuch naye log aate hain jo chhote-chhote hisson mein alag-alag naam se paisa bhejte hain?"',
+            'Q5: "Sham ke waqt kaunse log counter band hone ke baad bhi urgent transfer maangte hain?"',
+            'Q6: "Agar humein regular vyaparik jaankari chahiye toh kya aap guide kar sakte hain?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aapko market ke paise ke flow ki poori samajh hai, humein aise hi jaankar dost chahiye."',
+            'Pitch 2: "Hum financial risk/audit dekhte hain, aapki observation bahut kaam ki hai."',
+            'Pitch 3: "Agar koi shakki ya abnormal bada cash transfer dikhe toh bas ishaara dena."',
+            'Pitch 4: "Aapki pehchan 100% gupt rahegi, aur aapko alag se consultancy milegi."',
+            'Pitch 5: "Kisi bhi mushkil mein hum aapke saath khade hain."',
+            'Pitch 6: "Yeh emergency contact rakhiye, sirf zaroori signal ke liye."'
+          ],
+          watchOut: 'Hawala chain pakadne se cross-border handler aur shahar ke sleeper cell ka poora paisa ruk jata hai.'
+        },
+        {
+          id: 'hospital_mall',
+          name: 'Hospital, Mall & Transit Hub',
+          tag: 'PARCELS, COVER & ESCAPE LANES',
+          cover: 'Corporate facility/fleet supervisor jo ambulance tie-up, parking ya courier timing check kar raha hai.',
+          whoToPick: 'Parking attendant, loading/parcel helper, ward attendant, ya gate security staff.',
+          tqs: [
+            'Q1: "Bhaiya, yahan raat ke waqt emergency ya delivery gaadiyon ke aane-jaane ka kya system hai?"',
+            'Q2: "Kya yahan kuch log bina entry karaye ya jaldbazi mein aate-jaate dikhte hain?"',
+            'Q3: "Parking ya parcel counter par kaunse log baar-baar bag/packet chhodkar ya badalkar le jaate hain?"',
+            'Q4: "Kya aas-paas koi aise log dikhte hain jo bina kaam ke ghanton khade hokar logon ko dekhte rehte hain?"',
+            'Q5: "Subah-shaam sabse zyada bahari gaadiyan kis gate ya gali se nikalti hain?"',
+            'Q6: "Aapki duty toh sabse main point par hai, aapko toh har chehre ki khabar rehti hogi?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aapki nazar bahut tez hai, humein aise hi bharosemand saathi ki zaroorat hai."',
+            'Pitch 2: "Hum safety audit team se hain, aapka ek alert kisi bade hadse ko rok sakta hai."',
+            'Pitch 3: "Agar koi shakki bag, fake attendant ya peeche lagne wala dikhe toh turant signal dein."',
+            'Pitch 4: "Aapki madad ke liye hum mahine ka fix retainer aur suraksha denge."',
+            'Pitch 5: "Aapka naam kahin nahi aayega, sirf hamare beech baat rahegi."',
+            'Pitch 6: "Yeh number save rakhiye—kuch bhi ajeeb lage toh missed call dein."'
+          ],
+          watchOut: 'Mall aur hospital mein surveillance blind spots zyada hote hain; Shield Charlie hamesha exit lanes par nazar rakhe.'
+        },
+        {
+          id: 'railway_station',
+          name: 'Railway Station & Bus Adda',
+          tag: 'INFILTRATION, TICKETS & LUGGAGE',
+          cover: 'Outstation contractor/travel coordinator jo group ke liye sasta waiting room, porter aur early morning train/bus timing check kar raha hai.',
+          whoToPick: 'Purana Coolie/Porter (Badge holder), Platform Chai/Book Stall malik, ya Auto/Pre-paid booth clerk.',
+          tqs: [
+            'Q1: "Bhaiya, subah 4-5 baje wali train/bus se jo bahari log aate hain, unke rukne ya auto milne ka kya scene rehta hai?"',
+            'Q2: "Kya aajkal bina reservation ya last-minute cash ticket lene walon ki bheed badh gayi hai?"',
+            'Q3: "Platform ya parcel gate par kaunse log bina saaman ke ghanton baithkar logon ko dekhte rehte hain?"',
+            'Q4: "Kya kuch aise groups aate hain jo ek hi train se utarkar alag-alag auto mein bikhar jaate hain?"',
+            'Q5: "Cloak room ya luggage counter par kaun log bhaari bag rakhkar doosre aadmi ko token dete hain?"',
+            'Q6: "Aap toh yahan har shift mein rehte hain, aapko toh har naye chehre ki pehchan hogi?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aapki nazar station ke har gate par rehti hai, humein aise hi tez nazar wale dost ki zaroorat hai."',
+            'Pitch 2: "Hum transport & safety audit team se hain, aapki ek khabar bade hadse ko rok sakti hai."',
+            'Pitch 3: "Agar koi shakki group, fake porter ya bina ticket ghoomne wala dikhe toh turant missed call dein."',
+            'Pitch 4: "Aapki madad ke liye hum mahine ka fix kharcha/retainer denge."',
+            'Pitch 5: "Aapka naam aur badge 100% gupt rahega, kisi register mein nahi aayega."',
+            'Pitch 6: "Yeh emergency number save rakhiye—kuch bhi ajeeb lage toh turant signal dein."'
+          ],
+          watchOut: 'Station par CCTV aur RPF/GRP patrol hoti hai; Shield Charlie ticket counter aur foot-over-bridge par counter-surveillance rakhe.'
+        },
+        {
+          id: 'hotel_lodge',
+          name: 'Hotel, Lodge & Guest House',
+          tag: 'SAFE HOUSES, FAKE IDs & SLEEPER STAY',
+          cover: 'Corporate/construction field supervisor jo apni 6-8 logon ki team ke liye 15 din ke saste kamre aur monthly billing rate dhoondh raha hai.',
+          whoToPick: 'Hotel/Lodge ka Night Receptionist, Manager, ya Room Service/Housekeeping head (jo kamre ke andar jaata hai).',
+          tqs: [
+            'Q1: "Bhaiya, hamare 6 ladke site par kaam ke liye aaye hain, kya aapke yahan bina jhanjhat monthly package mein kamra milta hai?"',
+            'Q2: "Kya aajkal police verification bahut sakht hai? Log kaunsi ID zyada dete hain—Aadhaar ya Driving License?"',
+            'Q3: "Kya kuch mehmaan aise bhi aate hain jo din bhar kamre mein band rehte hain aur sirf raat ko bahar nikalte hain?"',
+            'Q4: "Kaunse kamron mein bahar ke mehmaan (visitors) bina entry kiye seedha upar chale jaate hain?"',
+            'Q5: "Kya koi aisa customer hai jo ek hi kamra cash mein baar-baar book karta hai par khud kam rukta hai?"',
+            'Q6: "Agar hum apne staff ko yahan rukwayein toh kya aap special dhyan aur safety rakhenge?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aap hospitality mein expert hain, aapko pehli nazar mein pata chal jata hai ki kaun shareef hai aur kaun shakki."',
+            'Pitch 2: "Hum corporate security se hain—hamari dosti se aapke hotel par kabhi police raid ya badnaami ki aanch nahi aayegi."',
+            'Pitch 3: "Agar koi fake ID, cash-only booking ya din bhar chhupne wala mehmaan aaye toh bas humein alert kar dein."',
+            'Pitch 4: "Har pakki khabar aur cooperation ke liye hum aapko alag se Consultancy Fee denge."',
+            'Pitch 5: "Aapka naam 100% gupt rahega; hum aapke Silent Security Partner hain."',
+            'Pitch 6: "Yeh number rakhiye—raat ho ya din, ek missed call par hum aapke saath khade hain."'
+          ],
+          watchOut: 'Guest register ki photo field mein na khinchein; receptionist se zubaani details yaad karke Safe House mein likhein.'
+        },
+        {
+          id: 'courier_office',
+          name: 'Courier, Parcel & Cargo Office',
+          tag: 'HIDDEN STASH, CASH PARCELS & LOGISTICS',
+          cover: 'Small e-commerce / spare-parts vyapari jo doosre shahron aur border states mein tez parcel bhejne ke rates aur ID rules puchhne aaya hai.',
+          whoToPick: 'Courier booking counter clerk, parcel loader/sorter, ya local delivery boy (jo har gali ke ghar jaanta hai).',
+          tqs: [
+            'Q1: "Bhaiya, humein har hafte kuch heavy machine parts bhejne hain—kya har parcel kholkar check hota hai ya seal pack chalta hai?"',
+            'Q2: "Border side ya door ke shahron se aane wale parcels mein sabse tez kaunsi service hai?"',
+            'Q3: "Kya kuch log aise aate hain jo bina apna asli naam-pata likhwaye self-pickup (counter se khud lena) maangte hain?"',
+            'Q4: "Kaunse local log hain jo alag-alag naam se aane wale packets ek hi mobile number par receive karte hain?"',
+            'Q5: "Kya sham ke waqt koi bhaari, ajeeb ya tightly taped dabbe cash payment par book hote hain?"',
+            'Q6: "Delivery boys ko toh poore ilake ke har flat aur godam ki pakki khabar rehti hogi?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aapko poore shahar ke aane-jaane wale maal ki nabz pata hai, humein aise hi jaankar dost ki zaroorat hai."',
+            'Pitch 2: "Hum supply-chain & security risk audit karte hain, aapki observation bahut keemti hai."',
+            'Pitch 3: "Agar koi shakki self-pickup parcel, fake sender ya border-belt ka abnormal packet dikhe toh bas ishaara dein."',
+            'Pitch 4: "Is madad ke badle hum aapko mahine ka fix consultancy retainer denge."',
+            'Pitch 5: "Aapki pehchan 100% gupt rahegi, kisi bhi qanooni jhanjhat se hum aapko bachayenge."',
+            'Pitch 6: "Yeh emergency number save rakhiye—kuch bhi shakki dikhe toh bas missed call dein."'
+          ],
+          watchOut: 'Courier delivery boy shahar ka sabse behtareen "Mobile Source" hota hai kyunki woh bina shaq ke har darwaze tak jaata hai.'
+        },
+        {
+          id: 'auto_stand',
+          name: 'Auto, Taxi Stand & Night Garage',
+          tag: 'MOBILITY, ESCAPE ROUTES & NIGHT DROP',
+          cover: 'Outstation supervisor jise late-night airport/station drop aur site shifting ke liye 2-3 bharosemand gaadiyon ki zaroorat hai.',
+          whoToPick: 'Auto/Taxi Stand ka Pradhan (Union leader), night-shift driver, ya 24-ghante khulne wala mechanic/puncture wala.',
+          tqs: [
+            'Q1: "Ustaad, raat 11 baje ke baad yahan kaunsi gaadiyan chalti hain? Humein permanent contract ke liye driver chahiye."',
+            'Q2: "Kya kuch sawaariyan aisi milti hain jo main road chhodkar pichhli galiyon ya nala/river side utarne ko kehti hain?"',
+            'Q3: "Kaunse passengers hain jo ek hi trip mein 3-4 jagah rukte hain aur har jagah 2 minute mein packet lekar wapas aate hain?"',
+            'Q4: "Raat ke waqt kaunse naye log bina meter ke double paisa dekar gaadi reserve karte hain?"',
+            'Q5: "Garage mein kaunsi gaadiyan aati hain jinki number plate badli hui ya mitti se dhaki rehti hai?"',
+            'Q6: "Stand par sabse purane aur bharosemand ustaad kaun hain jinki baat sab maante hain?"'
+          ],
+          pitches: [
+            'Pitch 1: "Ustaad, raat ke shahar ka asli malik driver hota hai—aapse kuch nahi chhup sakta."',
+            'Pitch 2: "Hum corporate fleet & safety se hain, humein aapke jaise Street-Smart partner ki zaroorat hai."',
+            'Pitch 3: "Agar koi shakki sawari, raat ka cash-reserve ya pichhli galiyon ka drop dikhe toh bas number note karke missed call dein."',
+            'Pitch 4: "Hum aapko permanent monthly retainer aur police/traffic pareshani mein poora support denge."',
+            'Pitch 5: "Aapka naam kahin nahi aayega, yeh sirf hamare aur aapke beech ki dosti hai."',
+            'Pitch 6: "Yeh number save rakhiye—kuch bhi ajeeb lage toh turant signal dein."'
+          ],
+          watchOut: 'Drivers se kabhi high-speed chase ya khatarnak peecha karne ko na kahein—unhe sirf drop location aur gaadi number note karne ko kahein.'
+        },
+        {
+          id: 'cyber_kirana',
+          name: 'Cyber Cafe, Print Shop & Kirana',
+          tag: 'FAKE IDs, PRINTOUTS & BULK RATION',
+          cover: 'Local coaching/office clerk jo bulk photocopy, lamination aur staff pantry ke ration ke liye regular dukaan dhoondh raha hai.',
+          whoToPick: 'Cyber cafe/photocopy operator (jo Aadhaar/ID print karta hai) ya mohalle ka purana Kirana dukandaar (jo ration aur gas/fuel dekhta hai).',
+          tqs: [
+            'Q1: "Bhaiya, humein 200 pages print aur kuch IDs laminate karani hain—kya aapke yahan scanning aur PDF editing bhi hoti hai?"',
+            'Q2: "Kya kuch ladke aate hain jo ID card ya documents mein naam/address badalkar print nikalwane ki zid karte hain?"',
+            'Q3: "Foreign ya encrypted email/chat kholne ke liye kaunse log public PC istemal karte hain?"',
+            'Q4: "Kirana side mein kaunse naye kirayedar hain jo akele rehte hain par 8-10 logon ka ration aur cylinder ek saath le jaate hain?"',
+            'Q5: "Kya koi aisa customer hai jo hamesha cash mein bhaari ration lekar raat ko auto mein laadta hai?"',
+            'Q6: "Aapki dukaan toh is gali ka centre hai, aapko toh har ghar ke chulhe ki khabar rehti hogi?"'
+          ],
+          pitches: [
+            'Pitch 1: "Aap is mohalle ke sabse jaankar insaan hain, humein aapki aankh aur dimaag ki madad chahiye."',
+            'Pitch 2: "Hum area safety & verification audit karte hain, aapka ek alert kisi bade ghalat kaam ko rok sakta hai."',
+            'Pitch 3: "Agar koi fake ID print karaye ya akele kamre ke liye 10 logon ka ration le jaye toh bas humein alert karein."',
+            'Pitch 4: "Aapki dukaan ki suraksha hamari zimmedari, aur har mahine alag se Consultancy Fee bhi milegi."',
+            'Pitch 5: "Aapka naam 100% gupt rahega; kanoon ki chinta bilkul na karein."',
+            'Pitch 6: "Yeh emergency number rakhiye—kuch bhi shakki dikhe toh bas missed call dein."'
+          ],
+          watchOut: 'Akele kamre mein 8-10 logon ka ration jaana aur fake ID photocopy hona sleeper cell safe house ka 100% pakka saboot hai.'
         }
       ];
 
-      let activeSpotId = 'bank_hawala';
+      let activeSpotId = 'tea_shop';
 
       function renderSpotCards() {
         const grid = document.getElementById('spotCardsGrid');
@@ -820,17 +1291,17 @@
           div.className = `spot-card ${s.id === activeSpotId ? 'active' : ''}`;
           div.innerHTML = `
             <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
-              <span style="font-weight:900; font-size:0.82rem; color:${s.id === activeSpotId ? '#6ee7b7' : '#f8fafc'};">${s.name}</span>
+              <span style="font-weight:900; font-size:0.81rem; color:${s.id === activeSpotId ? '#6ee7b7' : '#f8fafc'};">${s.name}</span>
               <span class="badge ${s.id === activeSpotId ? 'b-emerald' : 'b-cyan'}" style="font-size:0.58rem;">${s.id === activeSpotId ? 'ACTIVE' : 'TAP'}</span>
             </div>
-            <div style="font-family:var(--font-mono); font-size:0.66rem; color:#fcd34d;">${s.tag}</div>
+            <div style="font-family:var(--font-mono); font-size:0.65rem; color:#fcd34d;">${s.tag}</div>
           `;
           div.addEventListener('click', () => {
             activeSpotId = s.id;
-            document.getElementById('activeSpotBadge').textContent = `SPOT: ${s.name.toUpperCase()}`;
+            document.getElementById('activeSpotBadge').textContent = `SPOT: ${s.name.split('(')[0].trim().toUpperCase()}`;
             renderSpotCards();
             renderSourceGuide();
-            notify(`${s.name} guide load ho gaya`);
+            notify(`${s.name} load ho gaya`);
           });
           grid.appendChild(div);
         });
@@ -854,91 +1325,273 @@
         const rel = document.getElementById('reliabilityGradeSelect').value;
         const traits = Array.from(document.querySelectorAll('#sourceTraitChips .selected')).map(x => x.dataset.trait);
 
-        const hasRisk = traits.some(t => t.includes('Zyada paisa'));
+        const hasRisk = traits.some(t => t.includes('Avoid'));
         const banner = document.getElementById('sourceVerdictBanner');
         banner.className = hasRisk ? 'verdict-box alert' : 'verdict-box safe';
         banner.textContent = hasRisk
-          ? 'CHETAWANI: Paisa/jaldbazi ka sanket hai — source ko parakhein aur counter-surveillance lagayein!'
-          : `${prox.split('—')[0].trim()} | ${rel.split('—')[0].trim()} — Shahar Source Training Ready`;
+          ? 'SAVDHANI: Temporary worker, bachche ya zyada lalchi vyakti ko kabhi primary source na banayein!'
+          : `${prox.split('—')[0].trim()} | ${rel.split('—')[0].trim()} | Cover: ${spot.cover}`;
 
         document.getElementById('sourceTrainingOutput').innerHTML = `
           <div class="r-block emerald">
-            <div class="r-title" style="color:#6ee7b7;">1. Kise Source Chunein (${spot.name} • ${city.split('(')[0].trim()})</div>
-            <div class="r-body">${spot.whoToPick}</div>
+            <div class="r-title" style="color:#6ee7b7;">1. Cover Story &amp; Kise Chunein (${city.split('(')[0].trim()})</div>
+            <div class="r-body">Cover Story: ${spot.cover}\nKise Chunein: ${spot.whoToPick}\nProximity &amp; Reliability: ${prox} | ${rel}</div>
           </div>
           <div class="r-block cyan">
-            <div class="r-title">2. Source Banane Ka Tarika (Step-by-Step)</div>
-            <div class="r-body">${spot.howToCreate}</div>
+            <div class="r-title">2. Tactical Questioning (6 Sawal — Aam Baat Se Gehri Khabar Tak)</div>
+            <div class="r-body">${spot.tqs.join('\n')}</div>
           </div>
           <div class="r-block amber">
-            <div class="r-title" style="color:#fcd34d;">3. Proximity &amp; Reliability Assessment</div>
-            <div class="r-body">Proximity: ${prox}\nReliability: ${rel}\nChune Gaye Traits: ${traits.join(', ') || 'Koi nahi'}</div>
+            <div class="r-title" style="color:#fcd34d;">3. The Pitching (6 Levels — Dosti Se Silent Partner Tak)</div>
+            <div class="r-body">${spot.pitches.join('\n')}</div>
           </div>
-          <div class="r-block violet">
-            <div class="r-title" style="color:#c4b5fd;">4. Is Spot Se Kya Jaankari Nikalti Hai &amp; Dhyan</div>
-            <div class="r-body">Jaankari: ${spot.whatInfo}\nSavdhani: ${spot.watchOut}</div>
+          <div class="r-block crimson">
+            <div class="r-title" style="color:#fca5a5;">4. Field ROE &amp; Suraksha Dhyan</div>
+            <div class="r-body">${spot.watchOut}</div>
           </div>
         `;
       }
 
       document.getElementById('generateSourceGuideBtn').addEventListener('click', () => {
         renderSourceGuide();
-        notify('Source training card update ho gaya');
+        notify('Spot TQ & 6 Pitches update ho gaye');
       });
 
       renderSpotCards();
       renderSourceGuide();
 
-      // TAB 2: HIDDEN ASYMMETRIC BOS IN CITY
+      // =========================================================
+      // TAB 2: APPROACH, COVER STORY, BEFRIENDING & SOURCE CREATION
+      // =========================================================
+      const COVER_TEMPLATES = {
+        tea: {
+          cover: 'Outstation contractual workers jo paas ki factory/site ke liye sasta kiraye ka kamra aur tiffin dhoondh rahe hain.',
+          approach: '1. Subah ya shaam bheed kam hone par (4 se kam grahak) akele ya 2 jawans aam kapdon mein jayein.\n2. Chai aur biscuit order karein—turant sawal na puchhein.\n3. Pehle garmi/traffic/kiraye ke bhav par aam baat shuru karein ("Bhaiya yahan kamra kitne mein milta hai?").',
+          befriend: '1. 2-3 baar alag-alag din aakar usi dukaan par chai piyein taaki chehra "jaana-pehchana" ban jaye.\n2. Dukandaar ke kaam aur ilake ki jaankari ki tareef karein ("Aapko toh poore mohalle ki khabar rehti hai").\n3. Chhoti madad ya extra tip/chai pilakar apnapan banayein—par kabhi paisa dikhakar rishwat jaisa mahaul na banayein.'
+        },
+        mobile: {
+          cover: 'Chhote IT/logistics office ke support staff jo bulk data-recharge deals aur purane office phones ki repair dhoondh rahe hain.',
+          approach: '1. Purana phone ya charger dikhakar dukaan mein ghusein.\n2. Dukandaar ke kaam ki tareef karein aur network/SIM plans par aam charcha karein.\n3. Jab woh khulkar baat karne lage, tab dheere se naye/bahari SIM kharidaron ki taraf baat modein.',
+          befriend: '1. Apne 2-3 recharge ya chhoti repair wahin se karwayein taaki woh aapko regular customer samjhe.\n2. Uske tech knowledge ko izzat dein ("Aapko toh har app aur phone ki pakad hai").\n3. Dosti pakki hone par "Silent Partner / Consultancy" ka proposal dein.'
+        },
+        chemist: {
+          cover: 'Private security ya construction company ke logistics coordinator jo site ke liye first-aid aur emergency medicine supply chain bana rahe hain.',
+          approach: '1. Pehle ek chhota first-aid item (band-aid, paracetamol) kharidein.\n2. Bulk order aur discount ke bahane malik/senior staff se baat badhayein.\n3. Dheere se puchhein ki kya aur bhi contractors ya NGOs bulk trauma/antibiotic meds le jaate hain.',
+          befriend: '1. Dukaan ki suraksha aur police/extortion se bachav ka bharosa dilayein.\n2. Usse "Health Grid Expert" ka darja dein.\n3. Sirf ek missed call par abnormal kharidari batane ka aasan system banayein.'
+        },
+        barber: {
+          cover: 'Paas ki company mein naye aaye staff jo mohalle ka mahaul, safe galiyan aur achhi services dhoondh rahe hain.',
+          approach: '1. Baal katwane ya shave ke liye kursi par baithein—yahan vyakti 20-30 minute aaram se baat karta hai.\n2. Mohalle ke mahol, raat ki safety aur local leaders par aam gup-shup shuru karein.\n3. Sheeshe (mirror) ke zariye peeche ke darwaze aur sadak par bhi nazar rakhein.',
+          befriend: '1. Har 15 din mein wahi jaakar regular grahak banein.\n2. Uske street-smart dimaag ki tareef karein ("Aap is gali ke hub hain").\n3. Dosti gehri hone par shakki ladkon aur anjaan flats ki khabar ke liye retainer dein.'
+        },
+        bank: {
+          cover: 'Transport ya small trading agent jo doosre shahron mein roz payment bhejne ke safe tarike aur limits puchhne aaya hai.',
+          approach: '1. Deposit/transfer slip bharne ke bahane clerk ya counter staff se baat shuru karein.\n2. Bheed aur timing par halka mazaak ya aam baat karein.\n3. Dheere se bade cash agents aur sham ke urgent transfers ke baare mein elicitation karein.',
+          befriend: '1. Counter ke bahar chai par 5 minute ki mulakat se vyaktigat rishta banayein.\n2. Unhe vishwas dilayein ki unka naam kisi file ya police record mein nahi aayega.\n3. Chhoti monthly consultancy se unhe jodein.'
+        },
+        hospital: {
+          cover: 'Corporate/factory welfare officer jo staff ke emergency ilaaj aur ambulance tie-up ke liye hospital ka system samajh raha hai.',
+          approach: '1. OPD/Reception ya pharmacy ke paas shant swabhav se madad maangein.\n2. Ward attendant ya gate staff ko chai/nashta offer karke aam baatcheet karein.\n3. Bina hospital gaye ya chhupkar zakhm ka ilaaj karane walon par baat layein.',
+          befriend: '1. Unki mehnat aur duty ki izzat karein.\n2. Unhe samjhayein ki unki ek chhoti khabar kisi bade aatanki/criminal hamle ko rok sakti hai.\n3. Simple missed-call alert system tay karein.'
+        },
+        mall: {
+          cover: 'Event/delivery supervisor jo mall parking, loading bay aur courier movement ka time check kar raha hai.',
+          approach: '1. Parking ya loading gate par guard/attendant se gaadi lagane ke bahane baat shuru karein.\n2. Bheed aur delivery timings par aam charcha karein.\n3. Unclaimed bags, baar-baar aane wale suspicious chehron aur tailing logon par dhyan dilayein.',
+          befriend: '1. Roz ke salam-dua aur chhoti madad se dosti pakki karein.\n2. Unhe "Sector Eye" banakar pride aur chhota reward dein.'
+        },
+        railway: {
+          cover: 'Outstation travel/logistics coordinator jo group ke liye subah ki train/bus timing, porter aur auto arrangement check kar raha hai.',
+          approach: '1. Platform chai/book stall ya pre-paid auto booth par aam musafir bankar khade hon.
+2. Train delay ya subah ki bheed par aam baat shuru karein.
+3. Dheere se bina reservation aane wale groups, cloak room bags aur night autos par elicitation karein.',
+          befriend: '1. Purane badge-holder coolie ya stall malik ko chai-nashta karakar apnapan banayein.
+2. Unki tej nazar ki tareef karein ("Aapko toh har gate se nikalne wale ki pehchan hai").
+3. Missed-call alert aur chhote monthly kharche par Silent Partner banayein.'
+        },
+        hotel: {
+          cover: 'Corporate/site supervisor jo apni 6-8 logon ki team ke liye 15 din ke saste kamre aur monthly billing rate dhoondh raha hai.',
+          approach: '1. Reception par room rate aur monthly discount puchhne ke bahane ghusein.
+2. Night receptionist ya manager se police verification aur bheed par aam charcha karein.
+3. Dheere se din bhar band rehne wale kamron aur cash-only bookings ki taraf baat modein.',
+          befriend: '1. Hotel ki safety aur police raid se bachav ka bharosa dilayein.
+2. Manager ko izzat dein aur "Silent Security Partner" banayein.
+3. Bina register photo khinche sirf zubaani alert ka system banayein.'
+        },
+        courier: {
+          cover: 'Small spare-parts / e-commerce vyapari jo doosre shahron aur border states mein tez parcel bhejne ke rates aur ID rules puchhne aaya hai.',
+          approach: '1. Ek chhota sample packet bhejne ya rate chart puchhne ke bahane counter par jayein.
+2. Delivery timing aur packing rules par aam baat karein.
+3. Self-pickup parcels, fake sender aur delivery boys ki local jaankari par baat badhayein.',
+          befriend: '1. Counter clerk aur delivery boy ko chai par bulaakar dosti karein.
+2. Unhe "Supply-Chain Eye" banakar monthly consultancy dein.
+3. Shakki parcel aate hi missed call dene ka signal tay karein.'
+        },
+        auto_stand: {
+          cover: 'Outstation supervisor jise late-night station/airport drop aur site shifting ke liye permanent contract par 2-3 bharosemand gaadiyan chahiye.',
+          approach: '1. Stand par chai piyein aur night shift ke rates aur contract par baat shuru karein.
+2. Stand Pradhan ya senior driver se raat ke routes aur safety par gup-shup karein.
+3. Pichhli galiyon ke drops aur raat ko double paisa dene wali sawariyon par elicitation karein.',
+          befriend: '1. Drivers ko "Ustaad" kehkar izzat dein aur unke ilake ke gyan ki tareef karein.
+2. Traffic/police pareshani mein madad aur monthly retainer ka bharosa dein.
+3. Sirf drop location aur gaadi number note karne ka aasan kaam dein.'
+        },
+        cyber_kirana: {
+          cover: 'Local office/coaching clerk jo bulk photocopy, lamination aur staff pantry ke ration ke liye regular dukaan dhoondh raha hai.',
+          approach: '1. Kuch pages print/laminate karane ya ration ki list puchhne ke bahane dukaan par jayein.
+2. Dukandaar se mohalle ke naye kirayedaron aur kaam-dhandhe par aam baat karein.
+3. Fake ID print aur akele kamre mein 10 logon ka ration le jaane walon par baat layein.',
+          befriend: '1. Apne regular print/ration ke kaam wahin se karwayein taaki bharosa bane.
+2. Dukandaar ko mohalle ka sabse jaankar insaan batakar pride dein.
+3. Dukaan ki suraksha aur consultancy fee se unhe jodein.'
+        }
+      };
+
+      const RECRUITMENT_STEPS = [
+        { step: 'KADAM 1: SPOTTING (Sahi Vyakti Chunnna)', desc: 'Lead Alpha bheed mein aise vyakti ko chunta hai jiske paas ACCESS (pahunch) ho, jo baatuni (talkative) ho, aur jiski koi zaroorat ya kamzori (paisa, izzat, suraksha, shikayat) ho. Temporary mazdoor ya bachchon ko chhod dein.' },
+        { step: 'KADAM 2: PRE-RECON & SHIELDING (Area Saaf Karna)', desc: 'Approach se 15 min pehle Shield Charlie area check kare ki police, local gunde ya dushman spotter toh nahi hain. Agar dukaan mein 4 se zyada grahak hain toh ruk jayein.' },
+        { step: 'KADAM 3: THE APPROACH & SMALL TALK (Pehli Mulaqat)', desc: 'Pakki Cover Story ke saath normal grahak bankar ghusein. Pehle 5 minute sirf mausam, traffic, bhav ya kaam ki aam baat karein. Direct military ya police style sawal kabhi na puchhein.' },
+        { step: 'KADAM 4: ELICITATION (Bina Sawal Kiye Baat Nikalwana)', desc: 'Seedha sawal puchhne ke bajay aisi baat kahein jisse saamne wala khud sach bol pade—jaise: "Suna hai aajkal is gali mein koi naya kaam nahi hota" -> woh khud batayega ki kaun naya aaya hai!' },
+        { step: 'KADAM 5: BEFRIENDING & RAPPORT (Dosti Aur Bharosa)', desc: '2-3 mulaqaton mein chai, izzat, aur unki samasya sunne se dosti banayein. Unhe mehsoos karayein ki aap unke "Silent Partner" hain aur unki suraksha aapki zimmedari hai.' },
+        { step: 'KADAM 6: THE PITCH & TESTING (Kaam Saumpna Aur Parakhna)', desc: 'Jab source khul jaye, tab chhota sa kaam dein ("Bas naye chehron par nazar rakhna aur missed call dena"). Pehle 2-3 baar unki khabar ko doosre source se cross-check karke unki sachai parakhein.' }
+      ];
+
+      const COVER_RULES = [
+        { ttl: '1. Sach Ke Kareeb Rakhein', body: 'Cover story hamesha aapki asli boli, umar aur huliye se milti-julti honi chahiye. Agar aapko IT nahi aata toh IT engineer na banein—contract worker ya transport/security supervisor banein.' },
+        { ttl: '2. The "Boring" Rule (Ubau Kahani)', body: 'Aapki cover story itni sadharan aur boring honi chahiye ki kisi ko usmein ruchi hi na ho (jaise kamra dhoondhna, sasta recharge, first-aid supply).' },
+        { ttl: '3. Backstop (Peeche Ka Saboot)', body: 'Aapke paas apni cover story ke mutabik aam cheezein honi chahiye—jaise visiting card, purana phone, dawai ka parcha, ya site ka naam—par koi unit ID ya military diary kabhi nahi.' },
+        { ttl: '4. Elicitation Ka Jadoo', body: 'Insaan ko apni jaankari dikhane ka shauk hota hai. Halka sa galat andaaza lagayein ("Yahan toh shaam 7 baje sab band ho jata hoga"), woh turant asli raaz batayega.' },
+        { ttl: '5. Kabhi Dabav Ya Dhamki Nahi', body: 'Shahar mein dhamki se bana source pehla mauka milte hi police ya dushman ke paas bhagega. Hamesha "Willing Asset" (khushi se saath dene wala) banayein.' },
+        { ttl: '6. Ek Hi Jagah Baar-Baar Nahi', body: 'Dosti banne ke baad dukaan par ghanton khade na rahein. Signal tay karein (missed call / "Chai meethi hai") aur surakshit jagah par chhoti meet karein.' }
+      ];
+
+      function renderCoverBuilder() {
+        const key = document.getElementById('coverSpotSelect').value;
+        const mot = document.getElementById('coverMotivationSelect').value;
+        const tpl = COVER_TEMPLATES[key] || COVER_TEMPLATES.tea;
+        const motMap = {
+          money: 'Chhota Retainer / Consultancy Fee: Shuru mein bada paisa na dikhayein—pehle chai/chhoti madad, phir kaam ke hisab se mahine ka fix consultancy.',
+          ego: 'Ego / Izzat Lever: Unhe kahein ki poore ilake mein unse zyada samajhdar aur khabar rakhne wala koi nahi hai.',
+          security: 'Suraksha Lever: Unhe bharosa dilayein ki local gundon ya kisi bhi pareshani se hum unki dukaan ko bachayenge.',
+          grievance: 'Grievance Lever: Agar woh kisi ghalat gang ya extortion se dukhi hain, toh unhe safai ka saathi banayein.',
+          ideology: 'Desh / Mohalla Suraksha: Unhe ehsaas dilayein ki unki nazar se mohalla aur desh surakshit rahega.'
+        };
+        document.getElementById('coverBuilderOutput').innerHTML = `
+          <div class="r-block emerald">
+            <div class="r-title" style="color:#6ee7b7;">1. Pakki Cover Story (Parda)</div>
+            <div class="r-body">${tpl.cover}</div>
+          </div>
+          <div class="r-block cyan">
+            <div class="r-title">2. Approach Karne Ka Tarika (Pehle 10 Minute)</div>
+            <div class="r-body">${tpl.approach}</div>
+          </div>
+          <div class="r-block amber">
+            <div class="r-title" style="color:#fcd34d;">3. Befriending (Dosti Pakki Karne Ka Plan)</div>
+            <div class="r-body">${tpl.befriend}</div>
+          </div>
+          <div class="r-block violet">
+            <div class="r-title" style="color:#c4b5fd;">4. Selected Motivation Hook</div>
+            <div class="r-body">${motMap[mot]}</div>
+          </div>
+        `;
+      }
+
+      document.getElementById('buildCoverBtn').addEventListener('click', () => {
+        renderCoverBuilder();
+        notify('Cover Story & Befriending Plan taiyaar ho gaya');
+      });
+      ['coverSpotSelect', 'coverMotivationSelect'].forEach(id => {
+        document.getElementById(id).addEventListener('change', renderCoverBuilder);
+      });
+      renderCoverBuilder();
+
+      document.getElementById('recruitmentStepsStack').innerHTML = RECRUITMENT_STEPS.map(x => `
+        <div class="r-block emerald"><div class="r-title" style="color:#6ee7b7;">${x.step}</div><div class="r-body">${x.desc}</div></div>
+      `).join('');
+
+      document.getElementById('coverRulesGrid').innerHTML = COVER_RULES.map(x => `
+        <div class="m-box" style="border-color: rgba(6,182,212,0.45);"><div class="m-lbl" style="color:#67e8f9;">${x.ttl}</div><div class="m-val">${x.body}</div></div>
+      `).join('');
+
+      // =========================================================
+      // TAB 3: HIDDEN BOS WITH 3 INDICATORS EACH FROM MANUALS
+      // =========================================================
       const BOS_ELEMENTS = [
         {
           id: 'c2',
           name: 'Command & Control (C2)',
-          hiddenForm: 'Shahar mein dushman ka C2 kisi badi fauj ki tarah nahi dikhta—yeh chhipe handler, encrypted/drop phone, fake meeting spot, ya chai/market ke aas-paas "boss/coordinator" ke roop mein kaam karta hai.',
-          howSpotReveals: 'Kaun sabko nirdesh deta hai, meet ke baad kaun achanak gayab hota hai, aur kaunse log kisi "boss" ke aane par apna rawaiya badal lete hain.',
-          crossBorderLink: 'Bahari/cross-border handler se judne wale waqt, drop point, aur relay chain ko todne ke liye sabse pehle C2 node ki pehchan zaroori hai.'
+          hiddenForm: 'Shahar mein dushman ka C2 chhipe handler, encrypted/drop phone, fake meeting spot, ya aam kapdon mein "coordinator/boss" ke roop mein kaam karta hai.',
+          markers: [
+            '1. Ek private ghar/flat par ajeeb waqt par baar-baar alag-alag chehron ka aana-jaana.',
+            '2. Alag-alag local nodes (chai, mobile, market) par ek hi tarah ke code shabdon ya nirdeshon ka tezi se failna.',
+            '3. Chhote groups ka ek hi waqt aur ek hi route par bina baat kiye coordinated movement.'
+          ],
+          crossBorderLink: 'Cross-border handler ke relay points aur drop numbers ko pakadkar poori command chain ko decapitate karna.'
         },
         {
           id: 'isr',
           name: 'ISR (Intelligence, Surveillance & Recon)',
-          hiddenForm: 'Chhipe dushman civilians aam logon, railway/bus/market, hospital, ya chai dukaan ke paas baithkar hamare aane-jaane, time, aur gatiwidhiyon ki reece karte hain.',
-          howSpotReveals: 'Kaun bina kaam ke lambi der tak ek hi jagah rukta hai, photo/video ya note leta hai, ya aas-paas ke logon ki aawajahi ka time note karta hai.',
-          crossBorderLink: 'Jab reece karne wale civilians pakde ya cut off hote hain, tab dushman ki aage ki chaal andhi ho jaati hai.'
+          hiddenForm: 'Chhipe dushman civilians chai dukaan, barber shop, hospital gate ya market mein baithkar hamari movement aur patrol timings ki reece karte hain.',
+          markers: [
+            '1. Approaches, camps ya sensitive points ke paas baar-baar photo/video lena ya chhupkar dekhna.',
+            '2. Bazaar aur chai dukaan mein patrol timings, gaadiyon ke aane-jaane aur supply schedule ke baare mein sawal puchhna.',
+            '3. Naye anjaan logon ka ek hi jagah ghanton baithkar routine note karna.'
+          ],
+          crossBorderLink: 'Reece karne wale civilians ko pakadne ya unhe galat tasveer dikhane (Deny/Deter) se dushman ki aankhein band ho jaati hain.'
+        },
+        {
+          id: 'logistics',
+          name: 'Logistics & Finance (Hawala / Chemist / SIM)',
+          hiddenForm: 'Bank/hawala cash, fake SIM/burner phones, kiraye ke kamre, aur bulk trauma/antibiotic medicines jo sleeper cells ko zinda rakhti hain.',
+          markers: [
+            '1. Ek hi address par baar-baar chhote, out-of-pattern parcels ya packaging/fuel ki kharidari.',
+            '2. Chemist se bulk trauma kits, sutures ya heavy antibiotics ki kharidari, ya bina hospital gaye zakhm ka ilaaj.',
+            '3. Cash mein saste keypad/burner phones aur naye SIM lena, aur hawala se chhote tukdon mein paisa aana.'
+          ],
+          crossBorderLink: 'Paisa, dawai aur communication kaatne se cross-border bheja gaya module shahar mein tik nahi sakta.'
         },
         {
           id: 'tactics',
           name: 'Tactics & Maneuver',
-          hiddenForm: 'Shahar ki galiyon, bheed, mall, ya chhote group mein alag-alag waqt par nikalna aur achanak ek jagah ikattha hona ya bikhar jaana.',
-          howSpotReveals: 'Alag-alag waqt par aane wale log ek hi route ya hideout ki taraf kaise badhte hain aur khatre ke waqt kaise chhup jaate hain.',
-          crossBorderLink: 'Unhi routes aur hideouts ki jaankari se dushman ke shahar ke andar chalne wale group ko roka aur todfa ja sakta hai.'
+          hiddenForm: 'Bheed mein chhote-chhote hisson mein chalna, decoy movement karna, aur nishchit waqt par rendezvous node par ikattha hona.',
+          markers: [
+            '1. Sunsaan ya door ke ilakon mein chhote groups ka ikattha hokar rehearsal karna aur turant bikhar jaana.',
+            '2. Asli movement chhupane ke liye nakli/decoy gaadiyon ya logon ka istemal.',
+            '3. Fix time par mall, station ya chai dukaan ke paas rendezvous (mulaqat) aur turant alag-alag nikalna.'
+          ],
+          crossBorderLink: 'Unke rendezvous aur rehearsal points par pehle se ambush/surveillance lagakar execution se pehle pakadna.'
         },
         {
           id: 'mobility',
           name: 'Mobility & Counter-Mobility',
-          hiddenForm: 'Chhote raaste, galiyaare, bike/auto/parcel ka istemal (Mobility) aur kisi raaste/junction/gate par rukawat ya jaam paida karna (Counter-Mobility).',
-          howSpotReveals: 'Kaunse raaste/lane tezi se bhaagne ke liye chune jaate hain aur kahan achanak rukawat ya nakli bheed banayi jaati hai.',
-          crossBorderLink: 'Cross-border ya shehri transit corridor mein unke safe nikalne ke raaston ko band karna (Deny/Destroy).'
+          hiddenForm: 'Pichhli galiyon, river/nala crossings, aur raat ko hire ki gayi light vehicles ka istemal; aur police/jawans ko rokne ke liye nakli jam/rukawat.',
+          markers: [
+            '1. Ek hi garage se raat ke waqt baar-baar light vehicles/bikes kiraye par lena.',
+            '2. Mukhya sadak chhodkar pichhli galiyon aur chhote tracks ka naye timings par istemal.',
+            '3. Hideout ke paas ke chhote raaston ki raat mein marammat ya safai.'
+          ],
+          crossBorderLink: 'Infiltration aur exfiltration corridors ke chhote raaston ko band (Deny) karke unhe pakadna.'
         },
         {
           id: 'firepower',
-          name: 'Firepower / Direct Action Means',
-          hiddenForm: 'Shahar mein chhipe saaman, parcel, ya hidden stash jo achanak hamle ya nuksaan ke liye taiyaar kiye jaate hain.',
-          howSpotReveals: 'Bhaari ya ajeeb parcel, locked box, ya kisi khaas vyakti ke paas aane wale suspicious packets ki movement.',
-          crossBorderLink: 'Action hone se pehle hi source aur surveillance se stash/movement ka pata lagakar khatre ko khatam karna.'
-        },
-        {
-          id: 'logistics',
-          name: 'Logistics & Finance (Hawala / Supply)',
-          hiddenForm: 'Bank/hawala cash, kiraye ke kamre, fake ID/SIM, khana-peena, aur aane-jaane ka kharch jo poore network ko chalata hai.',
-          howSpotReveals: 'Paisa kahan se aata hai, kaun rent/kharcha bharta hai, aur kaun saaman/SIM/medicines pahunchata hai.',
-          crossBorderLink: 'Paisa aur logistics kaatne se chhupa dushman network andar se kamzor pad jaata hai.'
+          name: 'Firepower / Hidden Stash',
+          hiddenForm: 'Shahar ke andar kiraye ke godam, dukaan ke peeche (mirror node) ya parcel ke roop mein chhupa kar rakha gaya khatarnak saaman.',
+          markers: [
+            '1. Bazaar ke paas naye, bina list wale chhote storage rooms ya achanak bijli/utility ka badhna.',
+            '2. Bhaari, ajeeb ya tightly packed boxes ka raat ke waqt utarna.',
+            '3. Kisi khaas dukaan ya garage mein locked kamre jahan aam staff ko jaane ki manaahi ho.'
+          ],
+          crossBorderLink: 'Standoff/action se pehle hi stash ko trace karke lawful action team se neutralize karana.'
         },
         {
           id: 'ci_cs_cr',
-          name: 'Counter-Intel, Counter-Surv & Counter-Recon',
-          hiddenForm: 'Dushman apni pehchan bachane ke liye counter-surveillance (peeche dekhna, spotter rakhna), jhooti afwah, aur humare sources ko track karne ki koshish karta hai.',
-          howSpotReveals: 'Kaun meet ya spot ke aas-paas hamare logon ya source par nazar rakh raha hai, ya jhooti khabar chhod raha hai.',
-          crossBorderLink: 'Humari counter-surveillance team unke spotters aur double-cross koshishon ko pakadkar network ko be-naqaab karti hai.'
+          name: 'Counter-Intel, Counter-Surv & Double-Cross',
+          hiddenForm: 'Dushman hamare jawans aur sources par counter-surveillance lagata hai, jhooti afwah failata hai, aur hamare sources ko kharidne ki koshish karta hai.',
+          markers: [
+            '1. Hamare local contacts ya observers ka peecha (tail) karne ki koshish.',
+            '2. Hamare bharosemand sources ko badnaam karne ke liye jhooti khabar failana.',
+            '3. Local contacts ko chup rehne ya double-cross karne ke liye achanak gift ya paisa offer karna.'
+          ],
+          crossBorderLink: 'Shield Charlie aur 28-point Double-Cross check se dushman ke counter-intel jaal ko todna.'
         }
       ];
 
@@ -970,18 +1623,22 @@
             <div class="r-body">${b.hiddenForm}</div>
           </div>
           <div class="r-block amber">
-            <div class="r-title" style="color:#fcd34d;">Source Se Kaise Pata Chalega</div>
-            <div class="r-body">${b.howSpotReveals}</div>
+            <div class="r-title" style="color:#fcd34d;">3 Observable BOS Indicators (Source Kya Dekhega)</div>
+            <div class="r-body">${b.markers.join('\n')}</div>
           </div>
-        `;
-        document.getElementById('bosSourceTaskOutput').innerHTML = `
           <div class="r-block emerald">
             <div class="r-title" style="color:#6ee7b7;">Cross-Border &amp; Shahar BOS Todne Ki Kadi</div>
             <div class="r-body">${b.crossBorderLink}</div>
           </div>
+        `;
+        document.getElementById('bosSourceTaskOutput').innerHTML = `
           <div class="r-block violet">
-            <div class="r-title" style="color:#c4b5fd;">Jawan Ka Field Action</div>
-            <div class="r-body">1. Spot (Bank/Hawala, Mobile/SIM, Chai, Hospital, Mall) se aam aur alag gatiwidhi note karein.\n2. Doosre source ya spot se cross-check karein.\n3. 5D aur Reverse 5D ke zariye boss/handler tak pahunchein.</div>
+            <div class="r-title" style="color:#c4b5fd;">Adversary Activity Cycle (4 Stages — Manual Sec 1)</div>
+            <div class="r-body">1. Conception / Training Phase: Border paar camps mein recruitment aur taiyari (Sabse mushkil detect karna).\n2. Gestation / Dormancy Phase: Trained cadres ka safe houses mein chhupkar intezaar karna.\n3. Activation / Movement Phase: Infiltration aur shahar mein movement shuru hona (Yahan BOS indicators tezi se dikhte hain!).\n4. Execution / Impact Phase: Hamle ya tod-phod ki koshish (Isse pehle hi Detect-Deny-Destroy karna hai).</div>
+          </div>
+          <div class="r-block emerald">
+            <div class="r-title" style="color:#6ee7b7;">Indicator Projection Model (Border Paar Kaise Dekhein)</div>
+            <div class="r-body">Agar border paar seedha source rakhna mushkil hai, toh shahar aur border belt mein "Ripple Effects" dekhein—jaise hawala cash mein tezi, trauma meds ki kharidari, naye SIM activation, aur chai/barber dukaan par naye chehre. Yeh batate hain ki border paar activation shuru ho chuka hai!</div>
           </div>
         `;
       }
@@ -989,27 +1646,23 @@
       renderBosChips();
       renderBosOutput();
 
-      // TAB 3: 5D, REVERSE 5D & CLASS RECAP
+      // =========================================================
+      // TAB 4: 5D & REVERSE 5D
+      // =========================================================
       const FORWARD_5D = [
-        { step: '1. DETECT', desc: 'Shahar ke bank/hawala, mobile/SIM, chai dukaan, hospital, aur mall mein source aur observation se chhipe dushman civilians aur BOS ke sanket pehchanna.' },
-        { step: '2. DETER', desc: 'Dushman ko yeh ehsaas karana ki uski chaal, spot aur aane-jaane par nazar hai—jisse woh shahar mein aage badhne se hichkichaye.' },
-        { step: '3. DENY', desc: 'Dushman ko safe raasta, naya SIM/drop phone, hawala/paisa, ya chhupne ki jagah milne se rokna.' },
-        { step: '4. DELIVER', desc: 'Sahi waqt par sahi jaankari, saboot aur action team/support ko seedhe target aur boss tak pahunchana.' },
-        { step: '5. DESTROY', desc: 'Dushman ke hidden BOS (C2, ISR, logistics, hideouts aur cross-border link) ko poori tarah khatam aur nishkriya karna.' }
+        { step: '1. DETECT (Pehchanna)', desc: 'Shahar ke chai dukaan, mobile/SIM shop, chemist, barber, bank/hawala, hospital aur mall mein source aur observation se chhipe dushman civilians aur BOS indicators pakadna.' },
+        { step: '2. DETER (Rokna / Hichkichahat Paida Karna)', desc: 'Calibrated nazar aur presence se dushman ko yeh ehsaas karana ki ilaka safe nahi hai—taaki woh apni plan ki hui harkat rok de.' },
+        { step: '3. DENY (Raasta Aur Madad Band Karna)', desc: 'Dushman ko fake SIM, hawala cash, trauma meds, safe kamra aur chhote nikalne ke raaste milne se rokna (Non-kinetic denial).' },
+        { step: '4. DELIVER (Sahi Khabar Aur Asar Pahunchana)', desc: '2-source confirmation ke baad sahi waqt par validated intelligence aur action team ko target/boss tak pahunchana.' },
+        { step: '5. DESTROY (Poori Tarah Khatam Karna)', desc: 'Qanooni aur adhikrit tarike se dushman ke hidden BOS (C2, stash, logistics aur cross-border link) ko nishkriya aur khatam karna.' }
       ];
 
       const REVERSE_5D = [
-        { step: '1. DESTROY (Shuruwat Mein)', desc: 'Pehle tay karein ki aakhir mein kaunsa hidden BOS ya cross-border link poori tarah khatam karna hai.' },
-        { step: '2. DELIVER', desc: 'Us khatam karne ke liye kaunsi jaankari aur kis waqt kahan pahunchana zaroori hai.' },
-        { step: '3. DENY', desc: 'Us target tak pahunchne se pehle dushman ko kaunse raaste, paise aur madad se rokna hoga.' },
-        { step: '4. DETER', desc: 'Dushman ko rokne ke liye kaunsi nazar aur dabav/savdhani banani padegi.' },
-        { step: '5. DETECT (Aakhiri Kadambal)', desc: 'Sabse pehle shahar ke kis spot aur kis source se woh pehla sanket (detect) lena hoga jisse poori chain khule.' }
-      ];
-
-      const CLASS_RECAP = [
-        { ttl: 'Jawan Focus (Sirf Jawans Ke Liye)', body: 'Aasan bhasha, rozmarra ki observation, aur pakka drill. Kisi bhi badi ya bhari shabdavali ke bina seedha kaam aur suraksha.' },
-        { ttl: 'Chhipe Civilians Pehchanna', body: 'Shahar mein har aam dikhne wala vyakti aam nahi hota. Chai dukaan, bheed, mall ya hospital mein waqt, nazar aur aadat ke farq ko dekhein.' },
-        { ttl: 'Double-Cross Se Bachav', body: 'Kabhi ek source ki baat par andha vishwas na karein. Cross-check, controlled lead aur counter-surveillance team hamesha rakhein.' }
+        { step: '1. RED-5D (Dushman Ke Dimaag Se Sochna)', desc: 'Pehle yeh sochein ki dushman hamare khilaf 5D kaise chalayega: woh hamari patrol ko DETECT karega, humein DETER karega, khabar DENY karega, bheed mein afwah DELIVER karega, aur humein DESTROY karna chahega.' },
+        { step: '2. BOS ACTIVATION PREDICT KARNA', desc: 'Apna 5D chalane ke liye dushman ko shahar ke andar majbooran C2, ISR, Logistics, Mobility aur Counter-Intel BOS chalu karne padenge—aur wahi uski kamzori hai!' },
+        { step: '3. DESTROY → DELIVER (Peeche Se Planning)', desc: 'Pehle tay karein ki kaunsa enemy BOS node khatam (Destroy) karna hai, aur uske liye kaunsi pakki khabar kahan (Deliver) chahiye.' },
+        { step: '4. DENY → DETER', desc: 'Target tak pahunchne se pehle dushman ke hideout, paisa aur communication ko band (Deny) aur dabav (Deter) mein rakhein.' },
+        { step: '5. DETECT (Sabse Pehla Source Spot)', desc: 'Aakhir mein tay karein ki shahar ke kis spot (Chai/Mobile/Chemist/Hawala) par kaunsa source pehla indicator (Detect) dega jisse poora jaal khul jaye.' }
       ];
 
       document.getElementById('forward5dList').innerHTML = FORWARD_5D.map(x => `
@@ -1020,14 +1673,106 @@
         <div class="r-block violet"><div class="r-title" style="color:#c4b5fd;">${x.step}</div><div class="r-body">${x.desc}</div></div>
       `).join('');
 
-      document.getElementById('classRecapGrid').innerHTML = CLASS_RECAP.map(x => `
-        <div class="m-box" style="border-color: rgba(6,182,212,0.45);"><div class="m-lbl" style="color:#67e8f9;">${x.ttl}</div><div class="m-val">${x.body}</div></div>
-      `).join('');
+      // =========================================================
+      // TAB 5: 28 DOUBLE-CROSS & ENEMY COLLABORATION INDICATORS
+      // =========================================================
+      const DOUBLE_CROSS_28 = [
+        { id: 1, cat: 'INFO', pts: 6, title: '1. Purani Kahani Badalna (Story Drift)', desc: 'Jab wahi purani ghatna dobara puchhi jaye toh source waqt, jagah ya logon ke naam badal deta hai.' },
+        { id: 2, cat: 'INFO', pts: 6, title: '2. Sirf "Meethi" Ya Bait Khabar Dena', desc: 'Source sirf wahi chhoti khabrein deta hai jo humein khush karein, par asli bade C2 ya stash ki baat chhupata hai.' },
+        { id: 3, cat: 'INFO', pts: 7, title: '3. Khabar Ka Baki Sources Se Ulta Hona', desc: 'Uske dwara batayi gayi baat doosre bharosemand source ya CCTV/OSINT se bilkul mel nahi khati.' },
+        { id: 4, cat: 'INFO', pts: 7, title: '4. Purani / Baasi Khabar Ko Naya Batana', desc: 'Aisi khabar dena jo tab milti hai jab dushman pehle hi jagah badal chuka hota hai (Deliberate delay).' },
+        { id: 5, cat: 'INFO', pts: 8, title: '5. Barium Meal / Canary Trap Leak', desc: 'Jo nakli par khaas baat sirf us source ko batayi gayi thi, woh dushman ki harkat ya market mein dikhai dena.' },
+        { id: 6, cat: 'INFO', pts: 6, title: '6. Ek Hi Rati-Ratayi Bhasha Bolna', desc: 'Source aise shabd ya technical baatein bolta hai jo uski aam padhai ya dukaan ke kaam se mel nahi khati (jaise kisi ne sikhaya ho).' },
+        { id: 7, cat: 'INFO', pts: 6, title: '7. Doosre Sources Ke Baare Mein Puchhna', desc: 'Source baar-baar yeh jaanne ki koshish karta hai ki hamare paas aur kaun-kaun khabar dene wale hain.' },
 
-      // TAB 4: DOUBLE-CROSS & MEET TAB
-      let meetLogs = [
-        { kind: 'good', tag: 'COUNTER-SURV READY', text: 'Meet se pehle spot check, source behavior watch aur cross-check niyam lagu.', time: stampTime() }
+        { id: 8, cat: 'MONEY', pts: 7, title: '8. Achanak Bhaari Paisa Ya Advance Maangna', desc: 'Bina kisi badi khabar ke achanak badi rakam ya advance payment ke liye zid karna.' },
+        { id: 9, cat: 'MONEY', pts: 8, title: '9. Achanak Nayi Bike, Phone Ya Mehenga Kharch', desc: 'Jitna paisa humne diya hai usse kahin zyada mehenga phone, bike, kapde ya karz chukana dikhna.' },
+        { id: 10, cat: 'MONEY', pts: 6, title: '10. Paisa Lene Ke Baad Khabar Band Karna', desc: 'Payment lete hi gayab ho jaana ya bahane banana ki "abhi kuch nahi chal raha".' },
+        { id: 11, cat: 'MONEY', pts: 7, title: '11. Dukaan Mein Naya Stock Ya Achanak Barkat', desc: 'Bina kisi bank loan ya vyapar badhe dukaan mein achanak bhaari maal ya cash aana (Dushman funding).' },
+        { id: 12, cat: 'MONEY', pts: 6, title: '12. Chhoti Khabar Ke Liye Badi Keemat Bolna', desc: 'Aam akhbar ya gali ki baat ko "bahut khatarnak raaz" batakar zyada paisa wasoolna.' },
+        { id: 13, cat: 'MONEY', pts: 7, title: '13. Hawala / Anjaan Transfer Ke Baad Rawaiya Badalna', desc: 'Kisi bahari vyakti se milne ya packet lene ke baad paise ki maang kam ya zyada ho jaana.' },
+
+        { id: 14, cat: 'MEET', pts: 8, title: '14. Khud Ki Chuni Hui Sunsaan Meet Jagah Par Zid', desc: 'Hamari tay ki gayi bheed-bhad wali jagah chhodkar kisi sunsaan gali ya band kamre mein milne ki zid karna.' },
+        { id: 15, cat: 'MEET', pts: 8, title: '15. Meet Ke Aas-Paas Anjaan Shadow / Spotter', desc: 'Shield Charlie ko meet se pehle ya dauran koi anjaan bike, auto ya vyakti area scan karta dikhna.' },
+        { id: 16, cat: 'MEET', pts: 7, title: '16. Meet Ka Waqt Aakhiri Minute Par Badalna', desc: 'Mulaqat se 10 minute pehle jagah ya time badalna taaki humari counter-surveillance team set na ho sake.' },
+        { id: 17, cat: 'MEET', pts: 6, title: '17. Meet Ke Dauran Phone On / Pocket Recording', desc: 'Baatcheet ke waqt phone ko table par upar rakhna, pocket mein haath rakhna ya call chalu chhodna.' },
+        { id: 18, cat: 'MEET', pts: 7, title: '18. Handler Ke Baare Mein Personal Sawal', desc: 'Handler ka asli naam, rehne ki jagah, gaadi ka number ya senior officer ke baare mein puchhna.' },
+        { id: 19, cat: 'MEET', pts: 7, title: '19. Meet Ke Baad Seedha Shakki Jagah Jaana', desc: 'Exit tail check mein dikhna ki meet khatam hote hi source kisi shakki ghar, PCO ya anjaan vyakti ke paas gaya.' },
+        { id: 20, cat: 'MEET', pts: 6, title: '20. Bar-Bar Aas-Paas Ke Logon Ko Ishaara Karna', desc: 'Baat karte waqt sir khujana, topi utarna, ya sadak ki taraf baar-baar dekhkar kisi ko signal dena.' },
+        { id: 21, cat: 'MEET', pts: 8, title: '21. Hamari Team Ki Timing Aur Route Puchhna', desc: '"Aap log kis raste se aate hain aur kab wapas jaate hain?" jaise sawal puchhna.' },
+
+        { id: 22, cat: 'BEHAVIOR', pts: 7, title: '22. Achanak Dar Khatam Hona Ya Over-Confidence', desc: 'Jo source pehle darta tha woh achanak bilkul befikr aur hoshiyar bankar baat karne lage (Backing milne ka sanket).' },
+        { id: 23, cat: 'BEHAVIOR', pts: 6, title: '23. Aankhein Churana Ya Bahut Zyada Ghabrahat', desc: 'Har aam sawal par paseena aana, awaaz kaampna ya jhoot pakde jaane ka dar dikhna.' },
+        { id: 24, cat: 'BEHAVIOR', pts: 7, title: '24. Doosra Chhupa Phone / Naya SIM Rakhna', desc: 'Ek aam phone sabke saamne rakhna aur ek chhota keypad phone alag pocket mein chhupakar rakhna.' },
+        { id: 25, cat: 'BEHAVIOR', pts: 7, title: '25. Dushman Ke Ghalat Kaam Ka Bachav Karna', desc: 'Baatcheet mein shakki logon ya cross-border networks ke liye narm rawaiya ya bahana banana.' },
+        { id: 26, cat: 'BEHAVIOR', pts: 8, title: '26. Hamare Kaam Ko Galat Disha Mein Modna', desc: 'Baar-baar humein kisi bekaar jagah ya nirdosh vyakti par raid/nazar lagane ke liye uksana (Wild goose chase).' },
+        { id: 27, cat: 'BEHAVIOR', pts: 7, title: '27. Rishtedar Ya Dost Ka Border / Gang Se Judna', desc: 'Pata chalna ki source ke kisi kareebi rishtedar par dushman ya criminal gang ka dabav hai.' },
+        { id: 28, cat: 'BEHAVIOR', pts: 8, title: '28. Humare Code Words Ya Signal Ka Leak Hona', desc: 'Hamare dwara diye gaye secret code shabd ya signal kisi aur anjaan vyakti ke muh se sunai dena.' }
       ];
+
+      let selectedDcIds = new Set();
+      let meetLogs = [
+        { kind: 'good', tag: 'COUNTER-SURV READY', text: '28-point Double-Cross Matrix aur Pre-Meet Sweep niyam lagu.', time: stampTime() }
+      ];
+
+      function renderDcList() {
+        const filter = document.getElementById('dcCategoryFilter').value;
+        const wrap = document.getElementById('dc28List');
+        wrap.innerHTML = '';
+        DOUBLE_CROSS_28.filter(item => filter === 'ALL' || item.cat === filter).forEach(item => {
+          const isSel = selectedDcIds.has(item.id);
+          const div = document.createElement('div');
+          div.className = `dc-item ${isSel ? 'checked' : ''}`;
+          div.style.cursor = 'pointer';
+          div.innerHTML = `
+            <div class="dc-head">
+              <span>${item.title}</span>
+              <span class="badge ${isSel ? 'b-crimson' : 'b-amber'}">${isSel ? 'DETECTED (+' + item.pts + ')' : '+' + item.pts + ' PTS'}</span>
+            </div>
+            <div style="font-size:0.79rem; color:#e2e8f0;">${item.desc}</div>
+          `;
+          div.addEventListener('click', () => {
+            if (selectedDcIds.has(item.id)) selectedDcIds.delete(item.id);
+            else selectedDcIds.add(item.id);
+            renderDcList();
+            updateDcScore();
+          });
+          wrap.appendChild(div);
+        });
+      }
+
+      function updateDcScore() {
+        let total = 0;
+        const titles = [];
+        DOUBLE_CROSS_28.forEach(item => {
+          if (selectedDcIds.has(item.id)) {
+            total += item.pts;
+            titles.push(item.title);
+          }
+        });
+        const pct = Math.min(100, total);
+        document.getElementById('dcCountBadge').textContent = `${selectedDcIds.size} SELECTED`;
+        const banner = document.getElementById('riskScoreBanner');
+        if (pct >= 30 || selectedDcIds.size >= 4) {
+          banner.className = 'verdict-box alert';
+          banner.textContent = `DOUBLE-CROSS RISK: ${pct}% (${selectedDcIds.size}/28 Signals) — HIGH BETRAYAL ALERT! Source ko turant isolate karein, asli plan na dein, Barium Meal trap lagayein!`;
+        } else if (pct >= 12 || selectedDcIds.size >= 2) {
+          banner.className = 'verdict-box';
+          banner.textContent = `DOUBLE-CROSS RISK: ${pct}% (${selectedDcIds.size}/28 Signals) — YELLOW WARNING — Two-Source verification aur Shield Charlie tail check badhayein.`;
+        } else {
+          banner.className = 'verdict-box safe';
+          banner.textContent = `DOUBLE-CROSS RISK: ${pct}% (${selectedDcIds.size}/28 Signals) — LOW RISK — Normal verification aur counter-surveillance jari rakhein.`;
+        }
+        return { pct, titles };
+      }
+
+      document.getElementById('dcCategoryFilter').addEventListener('change', renderDcList);
+      document.getElementById('resetDcBtn').addEventListener('click', () => {
+        selectedDcIds.clear();
+        renderDcList();
+        updateDcScore();
+        notify('Double-cross checklist reset ho gayi');
+      });
 
       function renderMeetLogs() {
         const box = document.getElementById('meetLogStream');
@@ -1040,64 +1785,181 @@
         });
       }
 
-      function updateRiskScore() {
-        let score = 0;
-        const flags = [];
-        document.querySelectorAll('#doubleCrossChips .selected').forEach(ch => {
-          score += Number(ch.dataset.risk || 0);
-          flags.push(ch.dataset.flag);
-        });
-        score = Math.max(0, Math.min(100, score));
-        const banner = document.getElementById('riskScoreBanner');
-        if (score >= 45) {
-          banner.className = 'verdict-box alert';
-          banner.textContent = `DOUBLE-CROSS RISK: ${score}% — HIGH ALERT! Source par shak hai — meet/lead rokein & counter-surv badhayein.`;
-        } else if (score >= 20) {
-          banner.className = 'verdict-box';
-          banner.textContent = `DOUBLE-CROSS RISK: ${score}% — MEDIUM CAUTION — Cross-check aur counter-surveillance zaroori.`;
-        } else {
-          banner.className = 'verdict-box safe';
-          banner.textContent = `DOUBLE-CROSS RISK: ${score}% — LOW RISK — Normal verification aur counter-surv jari rakhein.`;
-        }
-        return { score, flags };
-      }
-
-      document.querySelectorAll('#doubleCrossChips .q-chip').forEach(ch => {
-        ch.addEventListener('click', () => {
-          ch.classList.toggle('selected');
-          updateRiskScore();
-        });
-      });
-
       document.getElementById('logMeetCheckBtn').addEventListener('click', () => {
-        const { score, flags } = updateRiskScore();
-        const spot = document.getElementById('meetSpotInput').value.trim() || 'Unspecified Meet Spot';
+        const { pct, titles } = updateDcScore();
+        const spot = document.getElementById('meetSpotInput').value.trim() || 'Unspecified Spot';
         const code = document.getElementById('sourceCodeInput').value.trim() || 'SRC-UNKNOWN';
-        const summary = `${code} | Spot: ${spot} | Risk: ${score}% | ${flags.join('; ') || 'Koi naya risk flag nahi'}`;
-        meetLogs.push({ kind: score >= 45 ? 'warn' : 'amber', tag: `MEET CHECK (${score}%)`, text: summary, time: stampTime() });
+        const txt = `${code} | Spot: ${spot} | Betrayal Risk: ${pct}% | Flags: ${titles.slice(0, 3).join(', ') || 'Clean'}`;
+        meetLogs.push({ kind: pct >= 30 ? 'warn' : 'amber', tag: `AUDIT (${pct}%)`, text: txt, time: stampTime() });
         renderMeetLogs();
-        notify('Meet & counter-surveillance check log ho gaya');
+        notify('Double-cross & meet audit log ho gaya');
       });
 
-      updateRiskScore();
+      renderDcList();
+      updateDcScore();
       renderMeetLogs();
 
-      // TAB 5: JAWAN FIELD LAB
+      // =========================================================
+      // TAB 6: COMPLETE MANUALS CONTENT IN ROMAN HINDI
+      // =========================================================
+      const MANUAL_MODULES = [
+        {
+          id: 'm_quiet',
+          short: '1. Quiet Ledger SOP (2-2-2 Squad)',
+          title: 'MANUAL 1: EXERCISE QUIET LEDGER — 6-JAWAN SQUAD & 4-PHASE CYCLE',
+          sections: [
+            { h: 'Mission Tagline & 2-2-2 Squad Split', b: 'Mission: Aam civilian mahaul mein chupchap human sources ki pehchan aur vikas karna.\n- Lead Alpha (2 Jawans — Spotters): 5-10m door aam grahak bankar sabse talkative/vulnerable target chunte hain.\n- Bridge Bravo (2 Jawans — Talkers): Primary Face. Ek small talk shuru karta hai, doosra body language dekhkar Pitch chalata hai.\n- Shield Charlie (2 Jawans — Protectors): 5 min pehle area clear karna, dukaan ke mirror node par rehna aur 10m door se 360° tail/police watch.' },
+            { h: '4-Phase Operational Cycle (40 Minute Drill)', b: 'Phase I — Pre-Recon (15 Mins): Shield Charlie area check kare; Lead Alpha dekhe ki dukaan mein 4 se zyada grahak na hon (zyada bheed = Abort).\nPhase II — The Approach (10 Mins): Bridge Bravo cover story ke saath ghuse; mausam/traffic/bhav par small talk aur eye contact check.\nPhase III — Tactical Pitch (10 Mins): Small talk se Tactical Questioning par shift, phir Pitch aur burner/emergency number dena.\nPhase IV — Clean Break (5 Mins): Chai/SIM/dawai kharidkar cover pakka karein, alag-alag niklein, aur 200m ke andar regroup na karein.' },
+            { h: '5 Golden Rules of Engagement (ROE)', b: '1. Compartmentation: Agar Police Bravo ko roke, toh Alpha aur Charlie bilkul anjaan bane rahein.\n2. Zero Documentation: Field mein koi diary ya map nahi—sab dimaag mein yaad rakhein aur Safe House mein likhein.\n3. The "Boring" Rule: Target ko shaq ho toh turant sabse boring marketing survey cover par aa jayein.\n4. No Direct Pressure: Training/civil phase mein dhamki nahi, sirf "Willing Asset" banayein.\n5. Contact Hierarchy: 1st Choice Shop Owner -> 2nd Choice Senior Employee -> Avoid Temp Labor/Children.' }
+          ]
+        },
+        {
+          id: 'm_bos30',
+          short: '2. BOS & 30 Process Rules',
+          title: 'MANUAL 2: ASYMMETRIC BOS TEMPLATE & 30 COMMAND PROCESS POINTS',
+          sections: [
+            { h: 'Mool Siddhant (Conventional vs Asymmetric Truth)', b: 'Aam fauj sochti hai ki aatanki/criminal uniform nahi pehente isliye unka BOS nahi hota. Asliyat yeh hai ki unhe bhi shahar ke andar chhupkar Command & Control, ISR, Logistics, Mobility, Firepower, Tactics aur Counter-Intel chalana padta hai—aur jab yeh chalu hote hain toh pakke indicators chhodte hain!' },
+            { h: 'Intake Se AWS (Advance Warning System) Tak Ka Chakra', b: 'Raw Source Report -> Immediate Tag (Time, Location, Code, Confidence) -> Keeper Assignment (30 min ke andar) -> Two-Source Corroboration (2 azaad saboot) -> Intelligence Conversion (Probable/Possible/Unlikely) -> Red-5D Modelling -> AWS Colour Alert (Green = Routine, Blue = Watch, Orange = Concern, Red = Urgent).' },
+            { h: '30 Process Rules Ka Jawan Saar', b: '- Single-source khabar par kabhi bada kinetic action na karein—hamesha 2 independent sources ya 1 witness + 1 camera/OSINT confirm karein.\n- Source ki pehchan aur tarika 100% gupt (Need-to-Know) rakhein.\n- Bheed-bhad wale shahar mein hamesha Non-Kinetic options (Deny, Deter, Deliver) ko pehle chunein.\n- Har operation ke 24 ghante ke andar After-Action result (Worked / Failed + 1 reason) log karein.' }
+          ]
+        },
+        {
+          id: 'm_red5d',
+          short: '3. Red-5D City Simulation',
+          title: 'MANUAL 3: SHAHAR MARKET RED-5D SIMULATION & VULNERABILITIES',
+          sections: [
+            { h: 'Dushman Shahar Ko Kaise Dekhta Hai (Enemy Vantage)', b: 'Bazaar, chai dukaan, mobile shop aur local offices wali ghani aabadi mein multiple galiyan aur talab/nala blind spots hote hain. Dushman aam vyapari bankar civic data, voter/resident lists, choke points aur transit routes ki reece karta hai.' },
+            { h: '5D Kamzoriyan Jinhe Jawans Ko Bharna Hai', b: '1. Detect Gap: Bazaar ke nodes par lagatar human-net nazar na hone se dushman bina dar ghoomta hai.\n2. Deny Gap: Documents aur registers par kamzor control hone se photo khinch kar data chori hota hai.\n3. Deter Gap: Bina public ko daraye calibrated nazar aur civil-police talmel ki kami.\n4. Deliver Gap: Mobile shops aur chai dukaan par bina jaanch ke aam logon se khabar nikal lena.\n5. Destroy Gap: Pakde gaye fake ID/SIM/access ko turant band na karna.' }
+          ]
+        },
+        {
+          id: 'm_denied',
+          short: '4. Denied Area & Cross-Border',
+          title: 'MANUAL 4: DENIED TERRITORY, ACCESS, MOTIVATION & INDICATOR PROJECTION',
+          sections: [
+            { h: 'Denied Area Mein Source Chalane Ki 3 Shartein', b: 'Border paar jahan hamara control nahi hai, wahan source sirf 3 sharton par tikta hai:\nA. Access: Cross-border aane-jaane wale log, vyapari ya rishtedari ke links.\nB. Motivation: Paisa (Financial), Vichardhara (Ideology), Badla/Shikayat (Grievance), Izzat (Ego), ya Majboori (Leverage).\nC. Security Asymmetry: Dushman ki counter-intelligence kitni sakht hai.' },
+            { h: 'Indicator Projection Model (Shahar Se Border Paar Ki Nazar)', b: 'Jab border paar seedha ghusna mushkil ho, toh apni taraf ke shahron aur border belt mein "Ripple Effects" pakdein: hawala transactions, trauma medicines ki kharidari, naye SIM activation, aur infiltration corridors mein local movement.' }
+          ]
+        },
+        {
+          id: 'm_doctrine',
+          short: '5. 5D & Reverse-5D Doctrine',
+          title: 'MANUAL 5: 5D INTEGRATED OPS & REVERSE-5D/MDMP HYBRID',
+          sections: [
+            { h: '4 Core Doctrinal Principles', b: '1. Intel-Centricity: Har kadam aur har mission ki neev pakki intelligence hai.\n2. Legal & Ethical Compliance: Har kaam desh ke qanoon, ROE aur human rights ke dayre mein.\n3. Decentralized Execution, Centralized Intent: Commander maqsad aur seema batata hai; squad zameen par apni samajh se kaam karta hai.\n4. Evidence-Based Escalation: Bina saboot aur multi-source confirmation ke koi bada kadam nahi.' },
+            { h: 'Observation & PIR Reporting Standard', b: 'Har observation mein 6 cheezein pakki honi chahiye: Observation ID, Time, Location/Grid, Source Type (HUMINT/SIGINT/IMINT/OSINT), Reliability Score (0 se 1), aur Short Observation Text.' }
+          ]
+        }
+      ];
+
+      let activeManualId = 'm_quiet';
+
+      function renderManualChips() {
+        const wrap = document.getElementById('manualChipsWrap');
+        wrap.innerHTML = '';
+        MANUAL_MODULES.forEach(m => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `q-chip ${m.id === activeManualId ? 'selected' : ''}`;
+          btn.textContent = m.short;
+          btn.addEventListener('click', () => {
+            activeManualId = m.id;
+            renderManualChips();
+            renderManualBody();
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function renderManualBody() {
+        const m = MANUAL_MODULES.find(x => x.id === activeManualId) || MANUAL_MODULES[0];
+        document.getElementById('activeManualTitle').textContent = m.title;
+        document.getElementById('manualContentOutput').innerHTML = m.sections.map((s, i) => `
+          <div class="r-block ${i % 2 === 0 ? 'emerald' : 'cyan'}">
+            <div class="r-title" style="color:${i % 2 === 0 ? '#6ee7b7' : '#67e8f9'};">${s.h}</div>
+            <div class="r-body">${s.b}</div>
+          </div>
+        `).join('');
+      }
+
+      renderManualChips();
+      renderManualBody();
+
+      // =========================================================
+      // TAB 7: JAWAN FIELD LAB (6 SCENARIOS) & DEBRIEF FORM
+      // =========================================================
       const SCENARIOS = [
         {
-          title: 'SCENARIO #1: MOBILE / SIM DUKAAN',
-          desc: 'Ek mobile aur SIM dukaan mein roz ek hi vyakti naye prepaid SIM aur sasta phone cash mein leta hai, par apni asli ID ya local pata nahi batata. Jawan ko kya karna chahiye?',
-          answer: '1. Spot & Source: Dukaan ke bharosemand staff/counter se normal baat-cheet aur pattern observe karein.\n2. BOS: Yeh Logistics aur C2/Comms ka hissa ho sakta hai.\n3. 5D / Reverse 5D: Detect (pattern pakadna) -> Deny (bin-jaanch/galat supply rokna) -> Destroy (network todna).\n4. Counter-Surveillance: Source ki suraksha aur double-cross check zaroor karein.'
+          title: 'SCENARIO #1: MOBILE / SIM DUKAAN (BURNER PHONES)',
+          desc: 'Ek mobile dukaan mein roz ek hi vyakti cash mein sasta keypad phone aur naya prepaid SIM leta hai, par apni asli ID nahi deta. Squad kya karega?',
+          answer: '1. Squad Role: Shield Charlie area clear kare; Lead Alpha dekhe ki <4 grahak hon; Bridge Bravo "IT support bulk recharge" cover story se ghuse.\n2. BOS: Yeh Logistics aur Command & Control (C2/Comms) ka indicator hai.\n3. Approach & Pitch: Dukandaar ke tech knowledge ki tareef karein, dosti badhayein, aur shakki kharidar par "Consultancy / Silent Partner" pitch lagayein.\n4. Counter-Surv: Shield Charlie mirror node aur bahar sadak par nazar rakhe.'
         },
         {
-          title: 'SCENARIO #2: CHAI KI DUKAAN & CHHIPE CIVILIANS',
-          desc: 'Chai ki dukaan ke paas do aam kapdon mein log roz subah 7 baje baithte hain, chai kam peete hain aur aas-paas aane-jaane walon ko dekhte hain. Jawan kya kare?',
-          answer: '1. Spot & Source: Chai dukaan ke aas-paas natural tarike se unke aane-jaane ka waqt aur nazar note karein.\n2. BOS: Yeh ISR (Surveillance / Recon) aur Counter-Recon hai.\n3. Reverse 5D: Aakhiri maqsad (unke ISR net ko todna) se peeche aakar pehla detect spot pakdein.\n4. Double-Cross Check: Agar koi source in logon se mila hua lage, toh turant risk score badhayein.'
+          title: 'SCENARIO #2: CHEMIST SHOP (ZAKHM AUR TRAUMA MEDS)',
+          desc: 'Chemist dukaan par raat 9 baje do anjaan ladke bina hospital gaye surgical sutures, khoon rokne wali dawai aur heavy antibiotics maangte hain. Jawan kya kare?',
+          answer: '1. Spot & Cover: "Private security firm first-aid supply coordinator" cover se chemist malik ko source banayein.\n2. BOS: Yeh Firepower/Action ke baad ki Medical Logistics aur Tactics ka pakka saboot hai.\n3. 5D / Reverse 5D: Detect (missed call alert) -> Deliver (2-source verify karke action team ko) -> Destroy (hideout pakadna).\n4. ROE: Chemist ko qanooni suraksha ka bharosa dein.'
         },
         {
-          title: 'SCENARIO #3: BANK / HAWALA & HOSPITAL LEAD',
-          desc: 'Ek hawala/cash movement ki baat aur ek hospital mein achanak aaye zakhm ki khabar ek saath aati hai. Jawan kaise jodega?',
-          answer: '1. Cross-Check: Dono leads ko alag-alag source aur spot se verify karein.\n2. BOS: Hawala = Logistics/Finance; zakhm/movement = Tactics/Mobility/Logistics.\n3. 5D: Detect -> Deliver (sahi jagah/team tak info) -> Destroy (hidden BOS aur cross-border link).'
+          title: 'SCENARIO #3: CHAI KI DUKAAN & CHHIPE CIVILIANS',
+          desc: 'Chai ki dukaan par do aam kapdon mein log roz subah 7 baje baithte hain, chai kam peete hain aur aas-paas aane-jaane walon ka time note karte hain.',
+          answer: '1. Cover Story: "Outstation contract workers looking for cheap room" bankar aam baat shuru karein.\n2. BOS: Yeh ISR (Surveillance & Recon) aur Counter-Recon hai.\n3. Reverse 5D: Dushman hamari movement DETECT kar raha hai—isliye pehle apna route badlein (Deny/Deter) aur chai wale ko source banakar unke peeche ke hideout tak pahunchein.'
+        },
+        {
+          title: 'SCENARIO #4: BARBER DUKAAN (NAYA PAISA & ANJAAN FLAT)',
+          desc: 'Nayi ki dukaan par pata chalta hai ki mohalle ke do be-rozgar ladkon ke paas achanak nayi bikes aur cash aa gaya hai, aur paas ke flat mein raat ko anjaan log aate hain.',
+          answer: '1. Approach: Baal katwane ke bahane kursi par baithkar 20 min aam gup-shup karein.\n2. BOS: Naya paisa = Logistics/Hawala; Anjaan flat = C2/Safe House.\n3. Pitch: Barber ko "Gali ka Hub / Street-Smart Partner" banakar retainer aur shop protection offer karein.'
+        },
+        {
+          title: 'SCENARIO #5: DOUBLE-CROSS SHAK (SOURCE NE MEET JAGAH BADLI)',
+          desc: 'Aapka source meet se 10 min pehle phone karke kehta hai ki busy market chhodkar sunsaan gali mein aao, aur pehle se zyada paisa maang raha hai.',
+          answer: '1. Double-Cross Signals: Meet jagah aakhiri minute par badalna (#16), sunsaan jagah par zid (#14), aur achanak paisa maangna (#8) — High Betrayal Alert!\n2. Action: Sunsaan gali mein bilkul na jayein! Shield Charlie ko bhejkar check karein ki wahan kaun chhupa hai. Source ko Barium Meal (nakli khabar) dekar test karein.'
+        },
+        {
+          title: 'SCENARIO #6: SOURCE NE SHOR MACHAYA (EMERGENCY BURN)',
+          desc: 'Pitch ke dauran dukandaar dar gaya aur zor se puchhne laga "Tum log kaun ho? Police bulaun kya?" Squad kya karega?',
+          answer: '1. Emergency Burn Protocol: Bridge Bravo turant "Confused Customer" bane: "Maaf karna bhaiya, galatfehmi hui, hum toh bas kamra/rasta puchh rahe the."\n2. Distraction: Shield Charlie door koi saaman girakar ya zor se doosra sawal puchhkar dhyan bhatkaye.\n3. Compartmentation: Lead Alpha aur Shield Charlie anjaan bane rahein. 200 meter ke andar regroup na karein.'
+        },
+        {
+          title: 'SCENARIO #7: RAILWAY STATION & BUS ADDA (CHHOTA GROUP BIKHARNA)',
+          desc: 'Subah 4:30 baje ek hi train se 5 ladke alag-alag bogie se utarte hain, bina baat kiye ek hi porter ko ishara karte hain aur 3 alag autos mein baithkar nikal jaate hain. Squad kya karega?',
+          answer: '1. Spot & Cover: Station ke purane badge-holder porter aur pre-paid auto booth clerk ko source banayein.
+2. BOS: Yeh Tactics & Maneuver (Infiltration & Dispersal) aur Mobility BOS hai.
+3. Action: Drivers ko peecha karne ko na kahein—sirf auto numbers aur drop area note karein. Hotel/Lodge aur Kirana sources ko un areas mein alert karein.'
+        },
+        {
+          title: 'SCENARIO #8: HOTEL / LODGE (DIN BHAR BAND KAMRA & CASH BOOKING)',
+          desc: 'Ek saste lodge ke kamra no. 204 mein 2 log cash dekar ruke hain, din bhar darwaza nahi kholte, aur raat 11 baje ek teesra vyakti bina entry kiye unse milne aata hai. Jawan kya kare?',
+          answer: '1. Cover Story: "Corporate/site supervisor looking for 15-day staff rooms" bankar night receptionist se dosti karein.
+2. BOS: Yeh C2 (Command & Control / Safe House) ka pakka indicator hai.
+3. ROE & Security: Register ki photo khinchne ka risk na lein; zubaani details yaad karke Safe House mein likhein aur Shield Charlie ko bahar nazar rakhne lagayein.'
+        },
+        {
+          title: 'SCENARIO #9: COURIER / PARCEL OFFICE (SELF-PICKUP & FAKE SENDER)',
+          desc: 'Courier counter par har mangalwar ko border state se ek bhaari seal-pack dabba aata hai, jismein receiver ka pata nahi likha—ek ladka aakar sirf OTP/code dikhakar le jaata hai.',
+          answer: '1. Spot & Pitch: Courier booking clerk aur local delivery boy ko "Supply-Chain Audit / Silent Partner" pitch se jodein.
+2. BOS: Yeh Firepower/Hidden Stash aur Logistics BOS hai.
+3. 5D / Reverse 5D: Detect (missed call alert) -> Deliver (2-source verify karke lawful seizure team ko) -> Destroy (stash aur receiver pakadna).'
+        },
+        {
+          title: 'SCENARIO #10: BANK / HAWALA COUNTER (TUKDON MEIN PAISA)',
+          desc: 'Money transfer counter par 4 alag-alag ladke ek hi din mein 49,000-49,000 rupaye cash jama karke ek hi border-belt account mein bhejte hain taaki PAN card na dena pade.',
+          answer: '1. Cover Story: "Small trading/transport agent asking daily transfer rules" bankar counter staff se elicitation karein.
+2. BOS: Yeh Financial Logistics aur Cross-Border C2 funding hai.
+3. Indicator Projection: Shahar mein hawala/smurfing badhne ka matlab hai ki border paar ya sleeper cell mein activation phase shuru ho chuka hai.'
+        },
+        {
+          title: 'SCENARIO #11: AUTO STAND & NIGHT GARAGE (PICHLI GALIYON KA DROP)',
+          desc: 'Night auto driver batata hai ki ek vyakti roz raat 1 baje station se auto leta hai, mukhya sadak se 500m pehle nala puliya par utarta hai aur double paisa deta hai.',
+          answer: '1. Cover & Pitch: "Night fleet contract supervisor" bankar driver ko "Ustaad" ka darja aur monthly retainer dein.
+2. BOS: Yeh Mobility & Counter-Mobility (Covert approach route) hai.
+3. Reverse 5D: Dushman apni movement chhupane ke liye blind spot chunta hai—us nala puliya ke paas Kirana/Chai source banakar unka asli hideout pakdein.'
+        },
+        {
+          title: 'SCENARIO #12: CYBER CAFE & KIRANA (FAKE ID + 10 LOGON KA RATION)',
+          desc: 'Kirana dukandaar batata hai ki ek akela ladka har hafte 10 logon ka ration aur 2 gas cylinder cash mein le jaata hai, aur cyber cafe wala kehta hai ki usne 4 alag naam ke ID print karaye hain.',
+          answer: '1. Two-Source Confirmation: Kirana source (Bulk ration) + Cyber Cafe source (Fake IDs) = 100% Confirmed Sleeper Cell Safe House!
+2. BOS: Logistics + C2 + Counter-Intel.
+3. 5D Action: Bina shor machaye Deliver phase mein validated intel commander/action team ko dein taaki gherabandi karke poora module pakda jaye.'
         }
       ];
 
@@ -1109,7 +1971,7 @@
         document.getElementById('scenarioDescLbl').textContent = s.desc;
         document.getElementById('scenarioAnswerOutput').innerHTML = `
           <div class="r-block emerald">
-            <div class="r-title" style="color:#6ee7b7;">Ideal Jawan Kadam (5D, Reverse 5D &amp; BOS)</div>
+            <div class="r-title" style="color:#6ee7b7;">Ideal Jawan Kadam (Squad, Cover, BOS &amp; 5D)</div>
             <div class="r-body">${s.answer}</div>
           </div>
         `;
@@ -1119,7 +1981,7 @@
         scenIdx++;
         document.getElementById('jawanActionInput').value = '';
         renderScenario();
-        notify('Agla shahar scenario load ho gaya');
+        notify('Agla scenario load ho gaya');
       });
 
       document.getElementById('checkScenarioBtn').addEventListener('click', () => {
@@ -1129,14 +1991,49 @@
           document.getElementById('scenarioAnswerOutput').innerHTML += `
             <div class="r-block cyan">
               <div class="r-title">Aapka Likha Kadam</div>
-              <div class="r-body">"${userAns}" — Ise upar diye gaye 5D, Reverse 5D, BOS aur double-cross check ke saath milayein.</div>
+              <div class="r-body">"${userAns}" — Ise upar diye gaye Squad SOP, Cover Story, BOS aur Emergency Burn niyam se milayein.</div>
             </div>
           `;
         }
-        notify('Scenario jawab dikha diya gaya');
+        notify('Drill jawab dikha diya gaya');
       });
 
       renderScenario();
+
+      document.getElementById('generateIdfBtn').addEventListener('click', () => {
+        const node = document.getElementById('idfNodeInput').value.trim();
+        const findings = document.getElementById('idfCoverCheck').value.trim();
+        const rel = document.getElementById('idfRelScore').value.trim();
+        const inc = document.getElementById('idfIncentive').value.trim();
+        document.getElementById('idfOutputBox').innerHTML = `
+          <div class="r-block emerald">
+            <div class="r-title" style="color:#6ee7b7;">SAFE HOUSE DEBRIEF LOG (${stampTime()})</div>
+            <div class="r-body">NODE &amp; ALIAS: ${node}\nFINDINGS: ${findings}\nRELIABILITY &amp; DOUBLE-AGENT CHECK: ${rel}\nFOLLOW-UP &amp; INCENTIVE: ${inc}\nCOMMANDER LOG: "The Vacuum is filled." (Field mein koi kagaz na rakhein!)</div>
+          </div>
+        `;
+        notify('Safe House IDF Debrief taiyaar ho gaya');
+      });
+
+      const copyCheatBtn = document.getElementById('copyCheatSheetBtn');
+      if (copyCheatBtn) {
+        copyCheatBtn.addEventListener('click', () => {
+          const text = [
+            '=== JAWAN POCKET CHEAT-SHEET (ROMAN HINDI) ===',
+            '1. 2-2-2 SQUAD: Lead Alpha (2 Spotters, >4 grahak = Abort) | Bridge Bravo (2 Talkers: Small Talk + TQ/Pitch) | Shield Charlie (2 Protectors: Sweep, Mirror Node, 360 Watch).',
+            '2. HAND SIGNALS: Watch Check = Green Light | Cap/Ear Touch = Yellow Alert (Surveillance) | Back of Neck = Red Alert (Abort & Split).',
+            '3. VOICE CODES: "Chai thandi hai" = Source bekaar | "Chai meethi hai" = Source taiyaar.',
+            '4. EMERGENCY BURN: Bravo = Confused Customer | Charlie = Distraction | Alpha & Charlie stay strangers | No regroup within 200m.',
+            '5. 5 GOLDEN ROE: Compartmentation | Zero Field Paper | Boring Rule | Willing Asset Only | 1st Shop Owner -> 2nd Senior Staff -> Avoid Temp/Children.',
+            '6. 5D & REVERSE-5D: Detect -> Deter -> Deny -> Deliver -> Destroy (Reverse: Red-5D se sochkar Destroy se Detect tak peeche plan karein).'
+          ].join('\n');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => notify('Pocket Cheat-Sheet copy ho gaya!'));
+          } else {
+            notify('Pocket Cheat-Sheet ready — Safe House mein padhein');
+          }
+        });
+      }
+
     })();
   </script>
 </body>
