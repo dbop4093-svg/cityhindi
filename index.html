@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SHAHAR HUMINT & BOS TRAINING APP — ROMAN HINDI (ZERO INTERNET)</title>
+  <style>
+    :root {
+      --bg-base: #070c14;
+      --bg-surface: #0d1522;
+      --bg-card: #121c2d;
+      --bg-elevated: #19263c;
+      --bg-input: #060a11;
+      --border-subtle: #22324d;
+      --border-strong: #33486b;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --emerald: #10b981;
+      --emerald-glow: rgba(16, 185, 129, 0.2);
+      --cyan: #06b6d4;
+      --cyan-glow: rgba(6, 182, 212, 0.2);
+      --amber: #f59e0b;
+      --amber-glow: rgba(245, 158, 11, 0.2);
+      --violet: #8b5cf6;
+      --violet-glow: rgba(139, 92, 246, 0.22);
+      --crimson: #ef4444;
+      --crimson-glow: rgba(239, 68, 68, 0.25);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      line-height: 1.48;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: linear-gradient(135deg, #09111e 0%, #111c30 55%, #191224 100%);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.45);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.65);
+      padding: 10px 14px;
+    }
+
+    .header-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-group { display: flex; align-items: center; gap: 10px; }
+
+    .brand-emblem {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(6, 182, 212, 0.24));
+      border: 1px solid rgba(16, 185, 129, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6ee7b7;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      background: linear-gradient(90deg, #f8fafc 0%, #6ee7b7 55%, #67e8f9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      font-family: var(--font-mono);
+      color: #6ee7b7;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+      flex-wrap: wrap;
+    }
+
+    .offline-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 9px var(--emerald);
+      animation: pulseDot 1.6s infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .header-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    .clock-pill {
+      background: var(--bg-input);
+      border: 1px solid rgba(6, 182, 212, 0.45);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #67e8f9;
+    }
+
+    .hdr-btn {
+      padding: 7px 10px;
+      border-radius: 10px;
+      font-size: 0.73rem;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .hdr-airgap { background: var(--emerald-glow); border-color: rgba(16, 185, 129, 0.55); color: #6ee7b7; }
+    .hdr-drill { background: var(--amber-glow); border-color: rgba(245, 158, 11, 0.55); color: #fcd34d; }
+
+    .tab-bar {
+      position: sticky;
+      top: 63px;
+      z-index: 50;
+      background: rgba(13, 21, 34, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 8px 12px;
+    }
+
+    .tab-bar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tab-bar-inner::-webkit-scrollbar { display: none; }
+
+    .nav-tab {
+      flex: 1 0 auto;
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .nav-tab:hover { color: var(--text-primary); border-color: var(--border-strong); }
+    .nav-tab.active {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.25), rgba(6, 182, 212, 0.22));
+      border-color: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.28);
+    }
+
+    @media (max-width: 820px) { .tab-bar { top: 102px; } }
+
+    .main-wrap {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 16px 14px 90px;
+    }
+
+    .tab-panel { display: none; animation: fadeIn 0.16s ease; }
+    .tab-panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-banner {
+      background: linear-gradient(135deg, #101a2d 0%, #15233b 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .banner-title { font-size: 1.05rem; font-weight: 900; color: #f8fafc; }
+    .banner-sub { font-size: 0.8rem; color: var(--text-secondary); margin-top: 2px; }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-surface) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 15px;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 11px;
+      flex-wrap: wrap;
+    }
+
+    .card-ttl {
+      font-size: 0.82rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #6ee7b7;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+
+    @media (max-width: 980px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 780px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+    .fg { margin-bottom: 10px; }
+    .fl {
+      display: block;
+      font-size: 0.69rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .fi, .ft, .fs {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      padding: 8px 10px;
+      outline: none;
+    }
+    .fi:focus, .ft:focus, .fs:focus { border-color: var(--cyan); }
+    .mono { font-family: var(--font-mono); font-weight: 700; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .btn:hover { filter: brightness(1.08); }
+    .btn:active { transform: scale(0.97); }
+    .btn-sm { padding: 6px 9px; font-size: 0.7rem; }
+    .btn-block { width: 100%; }
+
+    .btn-emerald { background: linear-gradient(135deg, #10b981, #059669); color: #022c22; }
+    .btn-cyan { background: linear-gradient(135deg, #06b6d4, #0284c7); color: #042f49; }
+    .btn-amber { background: linear-gradient(135deg, #f59e0b, #d97706); color: #1c1002; }
+    .btn-violet { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #ffffff; }
+    .btn-crimson { background: linear-gradient(135deg, #ef4444, #dc2626); color: #ffffff; }
+    .btn-slate { background: var(--bg-elevated); border-color: var(--border-strong); color: var(--text-primary); }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .b-emerald { background: var(--emerald-glow); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.45); }
+    .b-cyan { background: var(--cyan-glow); color: #67e8f9; border: 1px solid rgba(6, 182, 212, 0.45); }
+    .b-amber { background: var(--amber-glow); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .b-violet { background: var(--violet-glow); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.45); }
+    .b-crimson { background: var(--crimson-glow); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.55); }
+
+    .spot-card {
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 11px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .spot-card:hover { border-color: var(--cyan); }
+    .spot-card.active {
+      border-color: var(--emerald);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.14), rgba(25, 38, 60, 0.95));
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.24);
+    }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .q-chip {
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: #e2e8f0;
+      font-size: 0.73rem;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+    }
+    .q-chip:hover { border-color: var(--emerald); color: #6ee7b7; }
+    .q-chip.selected {
+      background: rgba(16, 185, 129, 0.26);
+      border-color: var(--emerald);
+      color: #6ee7b7;
+    }
+    .q-chip.warn-chip.selected {
+      background: rgba(239, 68, 68, 0.28);
+      border-color: var(--crimson);
+      color: #fca5a5;
+    }
+
+    .result-stack { display: flex; flex-direction: column; gap: 9px; }
+    .r-block {
+      background: var(--bg-elevated);
+      border-left: 4px solid var(--cyan);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .r-block.emerald { border-left-color: var(--emerald); }
+    .r-block.amber { border-left-color: var(--amber); }
+    .r-block.violet { border-left-color: var(--violet); }
+    .r-block.crimson { border-left-color: var(--crimson); }
+    .r-title { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 900; text-transform: uppercase; margin-bottom: 4px; color: #67e8f9; }
+    .r-body { font-size: 0.82rem; color: var(--text-primary); white-space: pre-line; }
+
+    .mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 6px; }
+    @media (max-width: 620px) { .mini-grid { grid-template-columns: 1fr; } }
+    .m-box { background: var(--bg-input); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 8px 10px; }
+    .m-lbl { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 800; color: var(--amber); margin-bottom: 3px; }
+    .m-val { font-size: 0.79rem; color: #f1f5f9; }
+
+    .log-stream {
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 10px;
+      max-height: 290px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+    }
+    .log-row {
+      padding: 9px 10px;
+      border-radius: 8px;
+      border-left: 3px solid var(--cyan);
+      background: rgba(25, 38, 60, 0.65);
+    }
+    .log-row.good { border-left-color: var(--emerald); }
+    .log-row.warn { border-left-color: var(--crimson); background: rgba(239, 68, 68, 0.14); }
+    .log-row.amber { border-left-color: var(--amber); }
+    .log-meta { display: flex; justify-content: space-between; font-size: 0.67rem; color: var(--text-secondary); margin-bottom: 3px; }
+
+    .verdict-box {
+      padding: 11px 13px;
+      border-radius: 12px;
+      font-family: var(--font-mono);
+      font-weight: 800;
+      font-size: 0.78rem;
+      margin-bottom: 12px;
+      border: 2px solid var(--amber);
+      background: var(--amber-glow);
+      color: #fcd34d;
+    }
+    .verdict-box.safe { border-color: var(--emerald); background: var(--emerald-glow); color: #6ee7b7; }
+    .verdict-box.alert { border-color: var(--crimson); background: var(--crimson-glow); color: #fca5a5; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #142034;
+      border: 1px solid var(--emerald);
+      color: #f8fafc;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.75);
+      z-index: 150;
+      opacity: 0;
+      transition: all 0.2s ease;
+      pointer-events: none;
+      max-width: 92vw;
+      text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3v18M3 12h18"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">SHAHAR HUMINT &amp; BOS TRAINING APP — JAWAN EDITION (ROMAN HINDI)</div>
+          <div class="brand-sub">
+            <span class="offline-dot"></span>
+            <span>ZERO INTERNET • BANGALORE &amp; BOMBAY SHAHAR SOURCE OPS • 5D &amp; REVERSE 5D • HIDDEN BOS • COUNTER-DOUBLE-CROSS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="clock-pill" id="sysClock">00:00:00 | -- ---</div>
+        <button type="button" class="hdr-btn hdr-airgap" id="offlineCheckBtn">ZERO NET: ACTIVE</button>
+        <button type="button" class="hdr-btn hdr-drill" id="quickDrillBtn">JAWAN DRILL QUIZ</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tab-bar">
+    <div class="tab-bar-inner">
+      <button type="button" class="nav-tab active" data-tab="tab-sources">1. Shahar Source Creation &amp; Spots</button>
+      <button type="button" class="nav-tab" data-tab="tab-bos">2. Hidden BOS &amp; Cross-Border Leads</button>
+      <button type="button" class="nav-tab" data-tab="tab-5d">3. 5D, Reverse 5D &amp; Class Notes</button>
+      <button type="button" class="nav-tab" data-tab="tab-counter">4. Counter-Double-Cross &amp; Meet Tab</button>
+      <button type="button" class="nav-tab" data-tab="tab-lab">5. Jawan Field Lab &amp; Test</button>
+    </div>
+  </nav>
+
+  <main class="main-wrap">
+
+    <!-- TAB 1: SOURCE CREATION, PROXIMITY, RELIABILITY & CITY SPOTS -->
+    <section id="tab-sources" class="tab-panel active">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">1. Shahar Mein Source banana, Proximity, Reliability &amp; Spot Training</h1>
+          <p class="banner-sub">Bank/Hawala, Mobile/SIM shop, Tea shop, Hospital, aur Mall mein source kaise chunें, kaise banayein, proximity aur reliability kaise parakhein, aur chhipe dushman civilians ko kaise pehchanein.</p>
+        </div>
+        <span class="badge b-emerald">HUMINT SOURCE OPS • ROMAN HINDI</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. Shahar Ke 5 Mukhya Spot (Tap Karke Seekhein)</div>
+            <span class="badge b-cyan" id="activeSpotBadge">SPOT: BANK &amp; HAWALA</span>
+          </div>
+
+          <div class="grid-2" id="spotCardsGrid" style="gap: 8px; margin-bottom: 12px;"></div>
+
+          <div class="fg">
+            <label class="fl" for="citySectorSelect">Shahar / Kshetra (Practice Scenario)</label>
+            <select id="citySectorSelect" class="fs">
+              <option value="Bangalore Shahar (Market, Tech/Transport Hub, Tea Stalls, Clinics)">Bangalore Shahar (Market, Transport Hub, Tea Stalls, Clinics)</option>
+              <option value="Bombay Shahar (Bazaar, Hawala Lane, Station/Port Belt, Chawl/Mall)">Bombay Shahar (Bazaar, Hawala Lane, Station/Port Belt, Chawl/Mall)</option>
+              <option value="Any Other Shahar (Border Transit / Metro / Mandi)">Any Other Shahar (Border Transit / Metro / Mandi)</option>
+            </select>
+          </div>
+
+          <div class="grid-2" style="gap: 8px; margin-bottom: 10px;">
+            <div>
+              <label class="fl" for="proximityLevelSelect">Source Proximity (Pahunch / Nazdeeki)</label>
+              <select id="proximityLevelSelect" class="fs">
+                <option value="P1 — Direct Access (Khud kaam/counter/billing/register par)">P1 — Direct Access (Khud kaam/counter/billing/register par)</option>
+                <option value="P2 — Routine Spot Presence (Roz wahi dukaan/chai/hospital mein)">P2 — Routine Spot Presence (Roz wahi dukaan/chai/hospital mein)</option>
+                <option value="P3 — Secondary / Suni-Sunayi (Doosre staff ya padosi se info)">P3 — Secondary / Suni-Sunayi (Doosre staff ya padosi se info)</option>
+              </select>
+            </div>
+            <div>
+              <label class="fl" for="reliabilityGradeSelect">Source Reliability &amp; Info Rating (A-F / 1-6)</label>
+              <select id="reliabilityGradeSelect" class="fs">
+                <option value="A1 — Completely Reliable + Confirmed Fact">A1 — Completely Reliable + Confirmed Fact</option>
+                <option value="B2 — Usually Reliable + Probably True">B2 — Usually Reliable + Probably True</option>
+                <option value="C3 — Fairly Reliable + Possibly True">C3 — Fairly Reliable + Possibly True</option>
+                <option value="D4 / E5 — Doubtful / Unreliable (Double-Cross Risk)">D4 / E5 — Doubtful / Unreliable (Double-Cross Risk)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="fl">Source Chunne Ke Sanket (Tap Karke Check Karein)</div>
+          <div class="chip-wrap" id="sourceTraitChips">
+            <span class="q-chip selected" data-trait="Roz ka kaam aur natural aana-jaana">Roz Ka Kaam &amp; Aana-Jaana</span>
+            <span class="q-chip selected" data-trait="Chhipe dushman civilians ki aadat aur chehre pehchanne ki kshamta">Chhipe Civilians Ki Pehchan</span>
+            <span class="q-chip" data-trait="Paisa/SIM/parcel/patient ki abnormal entry dekhta hai">Abnormal Entry Dekhta Hai</span>
+            <span class="q-chip warn-chip" data-trait="Zyada paisa maangta hai ya jaldbazi dikhata hai">Zyada Paisa / Jaldbazi (Risk)</span>
+          </div>
+
+          <button type="button" class="btn btn-emerald btn-block" id="generateSourceGuideBtn">SOURCE CREATION &amp; HANDLING GUIDE DIKHAEIN</button>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Jawan Ke Liye Source Creation &amp; Spot Training Card</div>
+            <span class="badge b-amber">STEP-BY-STEP</span>
+          </div>
+          <div class="verdict-box safe" id="sourceVerdictBanner">PROXIMITY &amp; RELIABILITY CHECK: Direct access + verified facts ko sabse upar rakhein.</div>
+          <div class="result-stack" id="sourceTrainingOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: HIDDEN ASYMMETRIC BOS IN CITY & CROSS-BORDER LEADS -->
+    <section id="tab-bos" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">2. Shahar Mein Chhipe Asymmetric Enemy Ke BOS &amp; Cross-Border Leads</h1>
+          <p class="banner-sub">Command &amp; Control, ISR, Tactics &amp; Maneuver, Mobility &amp; Counter-Mobility, Firepower, Logistics, Counter-Intel, Counter-Surveillance aur Counter-Recon — sab source se kaise pakdein.</p>
+        </div>
+        <span class="badge b-cyan">ALL BOS ELEMENTS</span>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl">A. Hidden BOS Element Chunein (Tap Karke Source Task &amp; Lead Dekhein)</div>
+          <span class="badge b-violet" id="activeBosBadge">BOS: COMMAND &amp; CONTROL</span>
+        </div>
+        <div class="chip-wrap" id="bosChipsGrid"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Shahar Mein Chhipe BOS Ka Swaroop (Kaise Kaam Karta Hai)</div>
+          </div>
+          <div class="result-stack" id="bosDetailOutput"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">C. Source Ko Kya Puchhein &amp; Cross-Border Link Kaise Jodein</div>
+          </div>
+          <div class="result-stack" id="bosSourceTaskOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: 5D, REVERSE 5D & CALCUTTA / BANGALORE CLASS DOCTRINE -->
+    <section id="tab-5d" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">3. 5D, Reverse 5D &amp; Humari Class Ke Sabhi Siddhant (Roman Hindi)</h1>
+          <p class="banner-sub">Detect, Deter, Deny, Deliver, Destroy aur Reverse 5D ko source operations, covert civilians, hawala/SIM/parcel/hospital/mall/chai dukaan aur BOS todne mein kaise lagayein.</p>
+        </div>
+        <span class="badge b-violet">5D + REVERSE 5D</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. 5D (Aage Se: Detect → Deter → Deny → Deliver → Destroy)</div>
+          </div>
+          <div class="result-stack" id="forward5dList"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Reverse 5D (Peeche Se: Destroy → Deliver → Deny → Deter → Detect)</div>
+          </div>
+          <div class="result-stack" id="reverse5dList"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-ttl">C. Calcutta &amp; Bangalore Class Ke Mukhya Points (Jawan Summary)</div>
+          <span class="badge b-emerald">COMPLETE CLASS RECAP</span>
+        </div>
+        <div class="grid-3" id="classRecapGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: COUNTER-DOUBLE-CROSS, COUNTER-SURVEILLANCE & MEET TAB -->
+    <section id="tab-counter" class="tab-panel">
+      <div class="section-banner" style="border-color: rgba(239, 68, 68, 0.5);">
+        <div>
+          <h1 class="banner-title" style="color: #fca5a5;">4. Double-Cross Rokna, Counter-Surveillance &amp; Source/Meet Tab</h1>
+          <p class="banner-sub">Kaise pata chale ki source dhokha de raha hai ya dushman ke haath mein khel raha hai? Meet se pehle aur meet ke dauran source aur handler par nazar kaise rakhein?</p>
+        </div>
+        <span class="badge b-crimson">ANTI-DOUBLE-CROSS</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card" style="border-color: rgba(239, 68, 68, 0.45);">
+          <div class="card-hdr">
+            <div class="card-ttl" style="color: #fca5a5;">A. Double-Cross Check &amp; Counter-Surveillance Tab</div>
+          </div>
+
+          <div class="fl">Source Ke Sanket Chunein (Risk Score Khud Calculate Hoga)</div>
+          <div class="chip-wrap" id="doubleCrossChips">
+            <span class="q-chip warn-chip" data-risk="25" data-flag="Kahani badalti hai ya waqt/jagah mein jhoot bolta hai">Kahani / Waqt Badalna (+25)</span>
+            <span class="q-chip warn-chip" data-risk="25" data-flag="Achanak bhaari paisa maangta hai ya baar-baar advance chahta hai">Achanak Paisa / Advance (+25)</span>
+            <span class="q-chip warn-chip" data-risk="20" data-flag="Meet ke aas-paas anjaan bike/scooter/vyakti chakkar kaat raha hai">Meet Ke Aas-Paas Shadow (+20)</span>
+            <span class="q-chip warn-chip" data-risk="20" data-flag="Sirf wohi info deta hai jo hamare haq mein dikhti hai (bait)">Sirf Bait / Meethi Info (+20)</span>
+            <span class="q-chip" data-risk="-15" data-flag="Counter-surveillance team ne meet area clean aur safe confirm kiya">Counter-Surv Clean (-15)</span>
+          </div>
+
+          <div class="verdict-box" id="riskScoreBanner">DOUBLE-CROSS RISK: 0% — LOW RISK (Monitor Jari Rakhein)</div>
+
+          <div class="fg">
+            <label class="fl" for="meetSpotInput">Meet Jagah &amp; Cover (Jaise: Chai ki Dukaan / Busy Market / Mall Parking)</label>
+            <input type="text" id="meetSpotInput" class="fi" value="Chai ki dukaan ke peeche wala corner — 2 counter-surveillance jawans aas-paas" />
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="sourceCodeInput">Source Code / Spot ID</label>
+            <input type="text" id="sourceCodeInput" class="fi mono" value="SRC-BLR-04 (Mobile/SIM Counter)" />
+          </div>
+
+          <button type="button" class="btn btn-crimson btn-block" id="logMeetCheckBtn">MEET &amp; COUNTER-SURVEILLANCE CHECK LOG KAREIN</button>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl" style="color: #fcd34d;">B. Source &amp; Handler Meet Niyam + Field Log</div>
+          </div>
+          <div class="result-stack" style="margin-bottom: 10px;">
+            <div class="r-block crimson">
+              <div class="r-title" style="color: #fca5a5;">1. Double-Cross Pehchanne Ke 4 Pakke Tarike</div>
+              <div class="r-body">- Cross-check: Ek hi baat alag waqt aur alag source/spot se milayein.
+- Trap test: Chhoti "controlled" lead dekar dekhein ki dushman wahi react karta hai ya nahi.
+- Behavior watch: Meet se pehle source ka ghabrana, phone chhupana, ya achanak mehenga kharch karna.
+- Counter-surveillance tab: Meet se 30 min pehle aur meet ke dauran 2 jawans door se source aur aas-paas ke logon par nazar rakhein.</div>
+            </div>
+            <div class="r-block emerald">
+              <div class="r-title" style="color: #6ee7b7;">2. Meet Suraksha Niyam (Jawan &amp; Handler)</div>
+              <div class="r-body">- Kabhi ek hi jagah, ek hi time par baar-baar meet na karein.
+- Handler ka asli naam, unit, ghar ya camp kabhi na khule.
+- Meeting se pehle aur baad mein counter-surveillance screen tail/spotter check kare.</div>
+            </div>
+          </div>
+          <div class="log-stream" id="meetLogStream"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: JAWAN FIELD LAB & SELF-CHECK DRILL -->
+    <section id="tab-lab" class="tab-panel">
+      <div class="section-banner">
+        <div>
+          <h1 class="banner-title">5. Jawan Field Lab — Shahar Scenario Practice &amp; Drill</h1>
+          <p class="banner-sub">Apne aap ko parakhein: kisi bhi shahar ke scene par sahi source spot, BOS, 5D/Reverse-5D, aur counter-surveillance kadam chunें.</p>
+        </div>
+        <span class="badge b-amber">ZERO INTERNET DRILL</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">A. Scenario Drill Selector</div>
+            <button type="button" class="btn btn-cyan btn-sm" id="nextScenarioBtn">Agla Scenario</button>
+          </div>
+          <div class="r-block amber" style="margin-bottom: 10px;">
+            <div class="r-title" style="color: #fcd34d;" id="scenarioTitleLbl">SCENARIO #1: MOBILE / SIM DUKAAN</div>
+            <div class="r-body" id="scenarioDescLbl">Ek mobile aur SIM dukaan mein roz ek hi vyakti naye prepaid SIM aur sasta phone cash mein leta hai, par apni asli ID ya local pata nahi batata. Jawan ko kya karna chahiye?</div>
+          </div>
+
+          <div class="fg">
+            <label class="fl" for="jawanActionInput">Jawan Ka Kadam (Apne Shabdon Mein Likhein — Optional)</label>
+            <input type="text" id="jawanActionInput" class="fi" placeholder="Jaise: Dukandaar ko source banayein, SIM record dekhein, counter-surv lagayein..." />
+          </div>
+
+          <button type="button" class="btn btn-emerald btn-block" id="checkScenarioBtn">DRILL JAWAB CHECK KAREIN</button>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div class="card-ttl">B. Ideal Jawan Response &amp; Doctrine Breakdown</div>
+          </div>
+          <div class="result-stack" id="scenarioAnswerOutput"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toastBar" role="status"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const toastEl = document.getElementById('toastBar');
+      let toastTimer = null;
+      function notify(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2500);
+      }
+
+      function stampTime() {
+        const d = new Date();
+        return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}:${String(d.getSeconds()).padStart(2, '0')}`;
+      }
+
+      function tickClock() {
+        const d = new Date();
+        const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+        const hh = String(d.getHours()).padStart(2, '0');
+        const mm = String(d.getMinutes()).padStart(2, '0');
+        const ss = String(d.getSeconds()).padStart(2, '0');
+        document.getElementById('sysClock').textContent = `${hh}:${mm}:${ss} | ${String(d.getDate()).padStart(2, '0')} ${months[d.getMonth()]}`;
+      }
+      setInterval(tickClock, 1000);
+      tickClock();
+
+      document.getElementById('offlineCheckBtn').addEventListener('click', () => {
+        notify('100% Offline Training App — Koi Internet Ya Bahari Server Nahi');
+      });
+
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.tab;
+          document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b === btn));
+          document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === target));
+        });
+      });
+
+      document.getElementById('quickDrillBtn').addEventListener('click', () => {
+        document.querySelector('.nav-tab[data-tab="tab-lab"]').click();
+        notify('Jawan Field Lab khul gaya');
+      });
+
+      // TAB 1: 5 CITY SPOTS
+      const CITY_SPOTS = [
+        {
+          id: 'bank_hawala',
+          name: 'Bank & Hawala / Cash',
+          tag: 'TRANSACTIONS & FUNDS',
+          whoToPick: 'Cashier, clerk, trusted runner, ya hawala/money-transfer counter ka aam staff jo aane-jaane walon ko pehchanta hai.',
+          howToCreate: '1. Pehle aam baat-cheet aur bharosa banayein (bina shaq paida kiye).\n2. Source ka kaam aur roz ka routine aasan rakhein.\n3. Chhote, safe aur bina khatre wale sawalon se shuru karein.',
+          whatInfo: 'Achanak bade cash deposits/withdrawals, tukdon mein transfer, baar-baar ek hi agent/courier ka aana, aur cross-border/bahari shehar se aane wale paison ke patron.',
+          watchOut: 'Rule todne ya illegal kaam karne ke liye source ko kabhi majboor na karein; double-cross check zaroor karein.'
+        },
+        {
+          id: 'mobile_sim',
+          name: 'Mobile & SIM Dukaan',
+          tag: 'COMMS & DROP PHONES',
+          whoToPick: 'Mobile repair technician, SIM activation/recharge counter ka staff, ya second-hand phone ka dukandaar.',
+          howToCreate: '1. Regular customer ya local jaankari ke zariye normal rishta banayein.\n2. Unhe sirf wahi dekhne ko kahein jo unki dukaan mein aam taur par hota hai.\n3. Unki suraksha aur pehchan puri tarah chhupi rakhein.',
+          whatInfo: 'Burner/drop phones, bar-bar naye SIM/recharge ke patterns, suspicious IMEI/repair requests, aur kaunse chehre naye numbers/devices le rahe hain.',
+          watchOut: 'Kisi bhi vyakti ka personal data galat tarike se nikalne ya qanoon todne ka pressure na dalein.'
+        },
+        {
+          id: 'tea_shop',
+          name: 'Chai Ki Dukaan (Tea Stall)',
+          tag: 'COVERT CIVILIANS & CHAT',
+          whoToPick: 'Chai banane wala, safai/service ladka, ya subah-shaam wahi baithne wala aam local vyakti.',
+          howToCreate: '1. Chai peene ke normal bahane se aam chehre jaisa vyavahar rakhein.\n2. Chhipe dushman civilians ki baatcheet, time aur bhasha par dhyaan dilayein.\n3. Source ko "reporter" nahi, balki apni aas-paas ki aadat batane wala banayein.',
+          whatInfo: 'Kaunse ajnabi ya chhipe civilians roz ek hi waqt par milte hain, kaun naye log aaye, aur kaun surveillance ya meeting spot ko dekh raha hai.',
+          watchOut: 'Chai dukaan par lambi der tak baithkar ya baar-baar ek hi jagah jaakar apni khud ki pehchan na khulein.'
+        },
+        {
+          id: 'hospital',
+          name: 'Hospital & Clinic',
+          tag: 'INJURED / COVER / LOGISTICS',
+          whoToPick: 'Ward attendant, pharmacy/billing helper, ambulance/gate staff, ya OPD line ka niyamit staff.',
+          howToCreate: '1. Shant aur madadgar rawaiye se bharosa banayein.\n2. Sirf aam observation aur aane-jaane ke time/pattern par focus rakhein.\n3. Mareez ya staff ki privacy aur medical maryada ka dhyan rakhein.',
+          whatInfo: 'Achanak aaye unexplained zakhm/jalne ke maamle, cash payment karke turant nikalne wale log, ya fake/dubious attendant movements.',
+          watchOut: 'Emergency ya ilaaj mein kisi bhi tarah ki rukawat na dalein.'
+        },
+        {
+          id: 'mall_market',
+          name: 'Mall, Mandi & Transit Hub',
+          tag: 'PARCELS, CROWDS & SURVEILLANCE',
+          whoToPick: 'Parking attendant, loading/parcel helper, security guard/staff, ya dukaan ka helper.',
+          howToCreate: '1. Bheed aur shor mein natural presence rakhein.\n2. Spotter aur counter-surveillance ke saath milkar kaam karein.\n3. Chhote-chhote cues (parcel, bag, time, route) ko jodne ki aadat dalein.',
+          whatInfo: 'Unclaimed bags/parcels, bheed mein peeche lagne wale counter-surveillance log, nakli/badli hui veshbhusha, aur nikalne ke raaste.',
+          watchOut: 'Bheed mein ghabrahat ya jaldbazi na dikhayein; hamesha safe exit/lane dekhein.'
+        }
+      ];
+
+      let activeSpotId = 'bank_hawala';
+
+      function renderSpotCards() {
+        const grid = document.getElementById('spotCardsGrid');
+        grid.innerHTML = '';
+        CITY_SPOTS.forEach(s => {
+          const div = document.createElement('div');
+          div.className = `spot-card ${s.id === activeSpotId ? 'active' : ''}`;
+          div.innerHTML = `
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+              <span style="font-weight:900; font-size:0.82rem; color:${s.id === activeSpotId ? '#6ee7b7' : '#f8fafc'};">${s.name}</span>
+              <span class="badge ${s.id === activeSpotId ? 'b-emerald' : 'b-cyan'}" style="font-size:0.58rem;">${s.id === activeSpotId ? 'ACTIVE' : 'TAP'}</span>
+            </div>
+            <div style="font-family:var(--font-mono); font-size:0.66rem; color:#fcd34d;">${s.tag}</div>
+          `;
+          div.addEventListener('click', () => {
+            activeSpotId = s.id;
+            document.getElementById('activeSpotBadge').textContent = `SPOT: ${s.name.toUpperCase()}`;
+            renderSpotCards();
+            renderSourceGuide();
+            notify(`${s.name} guide load ho gaya`);
+          });
+          grid.appendChild(div);
+        });
+      }
+
+      document.querySelectorAll('#sourceTraitChips .q-chip').forEach(ch => {
+        ch.addEventListener('click', () => {
+          ch.classList.toggle('selected');
+          renderSourceGuide();
+        });
+      });
+
+      ['citySectorSelect', 'proximityLevelSelect', 'reliabilityGradeSelect'].forEach(id => {
+        document.getElementById(id).addEventListener('change', renderSourceGuide);
+      });
+
+      function renderSourceGuide() {
+        const spot = CITY_SPOTS.find(x => x.id === activeSpotId) || CITY_SPOTS[0];
+        const city = document.getElementById('citySectorSelect').value;
+        const prox = document.getElementById('proximityLevelSelect').value;
+        const rel = document.getElementById('reliabilityGradeSelect').value;
+        const traits = Array.from(document.querySelectorAll('#sourceTraitChips .selected')).map(x => x.dataset.trait);
+
+        const hasRisk = traits.some(t => t.includes('Zyada paisa'));
+        const banner = document.getElementById('sourceVerdictBanner');
+        banner.className = hasRisk ? 'verdict-box alert' : 'verdict-box safe';
+        banner.textContent = hasRisk
+          ? 'CHETAWANI: Paisa/jaldbazi ka sanket hai — source ko parakhein aur counter-surveillance lagayein!'
+          : `${prox.split('—')[0].trim()} | ${rel.split('—')[0].trim()} — Shahar Source Training Ready`;
+
+        document.getElementById('sourceTrainingOutput').innerHTML = `
+          <div class="r-block emerald">
+            <div class="r-title" style="color:#6ee7b7;">1. Kise Source Chunein (${spot.name} • ${city.split('(')[0].trim()})</div>
+            <div class="r-body">${spot.whoToPick}</div>
+          </div>
+          <div class="r-block cyan">
+            <div class="r-title">2. Source Banane Ka Tarika (Step-by-Step)</div>
+            <div class="r-body">${spot.howToCreate}</div>
+          </div>
+          <div class="r-block amber">
+            <div class="r-title" style="color:#fcd34d;">3. Proximity &amp; Reliability Assessment</div>
+            <div class="r-body">Proximity: ${prox}\nReliability: ${rel}\nChune Gaye Traits: ${traits.join(', ') || 'Koi nahi'}</div>
+          </div>
+          <div class="r-block violet">
+            <div class="r-title" style="color:#c4b5fd;">4. Is Spot Se Kya Jaankari Nikalti Hai &amp; Dhyan</div>
+            <div class="r-body">Jaankari: ${spot.whatInfo}\nSavdhani: ${spot.watchOut}</div>
+          </div>
+        `;
+      }
+
+      document.getElementById('generateSourceGuideBtn').addEventListener('click', () => {
+        renderSourceGuide();
+        notify('Source training card update ho gaya');
+      });
+
+      renderSpotCards();
+      renderSourceGuide();
+
+      // TAB 2: HIDDEN ASYMMETRIC BOS IN CITY
+      const BOS_ELEMENTS = [
+        {
+          id: 'c2',
+          name: 'Command & Control (C2)',
+          hiddenForm: 'Shahar mein dushman ka C2 kisi badi fauj ki tarah nahi dikhta—yeh chhipe handler, encrypted/drop phone, fake meeting spot, ya chai/market ke aas-paas "boss/coordinator" ke roop mein kaam karta hai.',
+          howSpotReveals: 'Kaun sabko nirdesh deta hai, meet ke baad kaun achanak gayab hota hai, aur kaunse log kisi "boss" ke aane par apna rawaiya badal lete hain.',
+          crossBorderLink: 'Bahari/cross-border handler se judne wale waqt, drop point, aur relay chain ko todne ke liye sabse pehle C2 node ki pehchan zaroori hai.'
+        },
+        {
+          id: 'isr',
+          name: 'ISR (Intelligence, Surveillance & Recon)',
+          hiddenForm: 'Chhipe dushman civilians aam logon, railway/bus/market, hospital, ya chai dukaan ke paas baithkar hamare aane-jaane, time, aur gatiwidhiyon ki reece karte hain.',
+          howSpotReveals: 'Kaun bina kaam ke lambi der tak ek hi jagah rukta hai, photo/video ya note leta hai, ya aas-paas ke logon ki aawajahi ka time note karta hai.',
+          crossBorderLink: 'Jab reece karne wale civilians pakde ya cut off hote hain, tab dushman ki aage ki chaal andhi ho jaati hai.'
+        },
+        {
+          id: 'tactics',
+          name: 'Tactics & Maneuver',
+          hiddenForm: 'Shahar ki galiyon, bheed, mall, ya chhote group mein alag-alag waqt par nikalna aur achanak ek jagah ikattha hona ya bikhar jaana.',
+          howSpotReveals: 'Alag-alag waqt par aane wale log ek hi route ya hideout ki taraf kaise badhte hain aur khatre ke waqt kaise chhup jaate hain.',
+          crossBorderLink: 'Unhi routes aur hideouts ki jaankari se dushman ke shahar ke andar chalne wale group ko roka aur todfa ja sakta hai.'
+        },
+        {
+          id: 'mobility',
+          name: 'Mobility & Counter-Mobility',
+          hiddenForm: 'Chhote raaste, galiyaare, bike/auto/parcel ka istemal (Mobility) aur kisi raaste/junction/gate par rukawat ya jaam paida karna (Counter-Mobility).',
+          howSpotReveals: 'Kaunse raaste/lane tezi se bhaagne ke liye chune jaate hain aur kahan achanak rukawat ya nakli bheed banayi jaati hai.',
+          crossBorderLink: 'Cross-border ya shehri transit corridor mein unke safe nikalne ke raaston ko band karna (Deny/Destroy).'
+        },
+        {
+          id: 'firepower',
+          name: 'Firepower / Direct Action Means',
+          hiddenForm: 'Shahar mein chhipe saaman, parcel, ya hidden stash jo achanak hamle ya nuksaan ke liye taiyaar kiye jaate hain.',
+          howSpotReveals: 'Bhaari ya ajeeb parcel, locked box, ya kisi khaas vyakti ke paas aane wale suspicious packets ki movement.',
+          crossBorderLink: 'Action hone se pehle hi source aur surveillance se stash/movement ka pata lagakar khatre ko khatam karna.'
+        },
+        {
+          id: 'logistics',
+          name: 'Logistics & Finance (Hawala / Supply)',
+          hiddenForm: 'Bank/hawala cash, kiraye ke kamre, fake ID/SIM, khana-peena, aur aane-jaane ka kharch jo poore network ko chalata hai.',
+          howSpotReveals: 'Paisa kahan se aata hai, kaun rent/kharcha bharta hai, aur kaun saaman/SIM/medicines pahunchata hai.',
+          crossBorderLink: 'Paisa aur logistics kaatne se chhupa dushman network andar se kamzor pad jaata hai.'
+        },
+        {
+          id: 'ci_cs_cr',
+          name: 'Counter-Intel, Counter-Surv & Counter-Recon',
+          hiddenForm: 'Dushman apni pehchan bachane ke liye counter-surveillance (peeche dekhna, spotter rakhna), jhooti afwah, aur humare sources ko track karne ki koshish karta hai.',
+          howSpotReveals: 'Kaun meet ya spot ke aas-paas hamare logon ya source par nazar rakh raha hai, ya jhooti khabar chhod raha hai.',
+          crossBorderLink: 'Humari counter-surveillance team unke spotters aur double-cross koshishon ko pakadkar network ko be-naqaab karti hai.'
+        }
+      ];
+
+      let activeBosId = 'c2';
+
+      function renderBosChips() {
+        const wrap = document.getElementById('bosChipsGrid');
+        wrap.innerHTML = '';
+        BOS_ELEMENTS.forEach(b => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `q-chip ${b.id === activeBosId ? 'selected' : ''}`;
+          btn.textContent = b.name;
+          btn.addEventListener('click', () => {
+            activeBosId = b.id;
+            document.getElementById('activeBosBadge').textContent = `BOS: ${b.name.toUpperCase()}`;
+            renderBosChips();
+            renderBosOutput();
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function renderBosOutput() {
+        const b = BOS_ELEMENTS.find(x => x.id === activeBosId) || BOS_ELEMENTS[0];
+        document.getElementById('bosDetailOutput').innerHTML = `
+          <div class="r-block cyan">
+            <div class="r-title">Shahar Mein Chhupa ${b.name}</div>
+            <div class="r-body">${b.hiddenForm}</div>
+          </div>
+          <div class="r-block amber">
+            <div class="r-title" style="color:#fcd34d;">Source Se Kaise Pata Chalega</div>
+            <div class="r-body">${b.howSpotReveals}</div>
+          </div>
+        `;
+        document.getElementById('bosSourceTaskOutput').innerHTML = `
+          <div class="r-block emerald">
+            <div class="r-title" style="color:#6ee7b7;">Cross-Border &amp; Shahar BOS Todne Ki Kadi</div>
+            <div class="r-body">${b.crossBorderLink}</div>
+          </div>
+          <div class="r-block violet">
+            <div class="r-title" style="color:#c4b5fd;">Jawan Ka Field Action</div>
+            <div class="r-body">1. Spot (Bank/Hawala, Mobile/SIM, Chai, Hospital, Mall) se aam aur alag gatiwidhi note karein.\n2. Doosre source ya spot se cross-check karein.\n3. 5D aur Reverse 5D ke zariye boss/handler tak pahunchein.</div>
+          </div>
+        `;
+      }
+
+      renderBosChips();
+      renderBosOutput();
+
+      // TAB 3: 5D, REVERSE 5D & CLASS RECAP
+      const FORWARD_5D = [
+        { step: '1. DETECT', desc: 'Shahar ke bank/hawala, mobile/SIM, chai dukaan, hospital, aur mall mein source aur observation se chhipe dushman civilians aur BOS ke sanket pehchanna.' },
+        { step: '2. DETER', desc: 'Dushman ko yeh ehsaas karana ki uski chaal, spot aur aane-jaane par nazar hai—jisse woh shahar mein aage badhne se hichkichaye.' },
+        { step: '3. DENY', desc: 'Dushman ko safe raasta, naya SIM/drop phone, hawala/paisa, ya chhupne ki jagah milne se rokna.' },
+        { step: '4. DELIVER', desc: 'Sahi waqt par sahi jaankari, saboot aur action team/support ko seedhe target aur boss tak pahunchana.' },
+        { step: '5. DESTROY', desc: 'Dushman ke hidden BOS (C2, ISR, logistics, hideouts aur cross-border link) ko poori tarah khatam aur nishkriya karna.' }
+      ];
+
+      const REVERSE_5D = [
+        { step: '1. DESTROY (Shuruwat Mein)', desc: 'Pehle tay karein ki aakhir mein kaunsa hidden BOS ya cross-border link poori tarah khatam karna hai.' },
+        { step: '2. DELIVER', desc: 'Us khatam karne ke liye kaunsi jaankari aur kis waqt kahan pahunchana zaroori hai.' },
+        { step: '3. DENY', desc: 'Us target tak pahunchne se pehle dushman ko kaunse raaste, paise aur madad se rokna hoga.' },
+        { step: '4. DETER', desc: 'Dushman ko rokne ke liye kaunsi nazar aur dabav/savdhani banani padegi.' },
+        { step: '5. DETECT (Aakhiri Kadambal)', desc: 'Sabse pehle shahar ke kis spot aur kis source se woh pehla sanket (detect) lena hoga jisse poori chain khule.' }
+      ];
+
+      const CLASS_RECAP = [
+        { ttl: 'Jawan Focus (Sirf Jawans Ke Liye)', body: 'Aasan bhasha, rozmarra ki observation, aur pakka drill. Kisi bhi badi ya bhari shabdavali ke bina seedha kaam aur suraksha.' },
+        { ttl: 'Chhipe Civilians Pehchanna', body: 'Shahar mein har aam dikhne wala vyakti aam nahi hota. Chai dukaan, bheed, mall ya hospital mein waqt, nazar aur aadat ke farq ko dekhein.' },
+        { ttl: 'Double-Cross Se Bachav', body: 'Kabhi ek source ki baat par andha vishwas na karein. Cross-check, controlled lead aur counter-surveillance team hamesha rakhein.' }
+      ];
+
+      document.getElementById('forward5dList').innerHTML = FORWARD_5D.map(x => `
+        <div class="r-block emerald"><div class="r-title" style="color:#6ee7b7;">${x.step}</div><div class="r-body">${x.desc}</div></div>
+      `).join('');
+
+      document.getElementById('reverse5dList').innerHTML = REVERSE_5D.map(x => `
+        <div class="r-block violet"><div class="r-title" style="color:#c4b5fd;">${x.step}</div><div class="r-body">${x.desc}</div></div>
+      `).join('');
+
+      document.getElementById('classRecapGrid').innerHTML = CLASS_RECAP.map(x => `
+        <div class="m-box" style="border-color: rgba(6,182,212,0.45);"><div class="m-lbl" style="color:#67e8f9;">${x.ttl}</div><div class="m-val">${x.body}</div></div>
+      `).join('');
+
+      // TAB 4: DOUBLE-CROSS & MEET TAB
+      let meetLogs = [
+        { kind: 'good', tag: 'COUNTER-SURV READY', text: 'Meet se pehle spot check, source behavior watch aur cross-check niyam lagu.', time: stampTime() }
+      ];
+
+      function renderMeetLogs() {
+        const box = document.getElementById('meetLogStream');
+        box.innerHTML = '';
+        meetLogs.slice().reverse().forEach(item => {
+          const d = document.createElement('div');
+          d.className = `log-row ${item.kind}`;
+          d.innerHTML = `<div class="log-meta"><span>${item.tag}</span><span>${item.time}</span></div><div>${item.text}</div>`;
+          box.appendChild(d);
+        });
+      }
+
+      function updateRiskScore() {
+        let score = 0;
+        const flags = [];
+        document.querySelectorAll('#doubleCrossChips .selected').forEach(ch => {
+          score += Number(ch.dataset.risk || 0);
+          flags.push(ch.dataset.flag);
+        });
+        score = Math.max(0, Math.min(100, score));
+        const banner = document.getElementById('riskScoreBanner');
+        if (score >= 45) {
+          banner.className = 'verdict-box alert';
+          banner.textContent = `DOUBLE-CROSS RISK: ${score}% — HIGH ALERT! Source par shak hai — meet/lead rokein & counter-surv badhayein.`;
+        } else if (score >= 20) {
+          banner.className = 'verdict-box';
+          banner.textContent = `DOUBLE-CROSS RISK: ${score}% — MEDIUM CAUTION — Cross-check aur counter-surveillance zaroori.`;
+        } else {
+          banner.className = 'verdict-box safe';
+          banner.textContent = `DOUBLE-CROSS RISK: ${score}% — LOW RISK — Normal verification aur counter-surv jari rakhein.`;
+        }
+        return { score, flags };
+      }
+
+      document.querySelectorAll('#doubleCrossChips .q-chip').forEach(ch => {
+        ch.addEventListener('click', () => {
+          ch.classList.toggle('selected');
+          updateRiskScore();
+        });
+      });
+
+      document.getElementById('logMeetCheckBtn').addEventListener('click', () => {
+        const { score, flags } = updateRiskScore();
+        const spot = document.getElementById('meetSpotInput').value.trim() || 'Unspecified Meet Spot';
+        const code = document.getElementById('sourceCodeInput').value.trim() || 'SRC-UNKNOWN';
+        const summary = `${code} | Spot: ${spot} | Risk: ${score}% | ${flags.join('; ') || 'Koi naya risk flag nahi'}`;
+        meetLogs.push({ kind: score >= 45 ? 'warn' : 'amber', tag: `MEET CHECK (${score}%)`, text: summary, time: stampTime() });
+        renderMeetLogs();
+        notify('Meet & counter-surveillance check log ho gaya');
+      });
+
+      updateRiskScore();
+      renderMeetLogs();
+
+      // TAB 5: JAWAN FIELD LAB
+      const SCENARIOS = [
+        {
+          title: 'SCENARIO #1: MOBILE / SIM DUKAAN',
+          desc: 'Ek mobile aur SIM dukaan mein roz ek hi vyakti naye prepaid SIM aur sasta phone cash mein leta hai, par apni asli ID ya local pata nahi batata. Jawan ko kya karna chahiye?',
+          answer: '1. Spot & Source: Dukaan ke bharosemand staff/counter se normal baat-cheet aur pattern observe karein.\n2. BOS: Yeh Logistics aur C2/Comms ka hissa ho sakta hai.\n3. 5D / Reverse 5D: Detect (pattern pakadna) -> Deny (bin-jaanch/galat supply rokna) -> Destroy (network todna).\n4. Counter-Surveillance: Source ki suraksha aur double-cross check zaroor karein.'
+        },
+        {
+          title: 'SCENARIO #2: CHAI KI DUKAAN & CHHIPE CIVILIANS',
+          desc: 'Chai ki dukaan ke paas do aam kapdon mein log roz subah 7 baje baithte hain, chai kam peete hain aur aas-paas aane-jaane walon ko dekhte hain. Jawan kya kare?',
+          answer: '1. Spot & Source: Chai dukaan ke aas-paas natural tarike se unke aane-jaane ka waqt aur nazar note karein.\n2. BOS: Yeh ISR (Surveillance / Recon) aur Counter-Recon hai.\n3. Reverse 5D: Aakhiri maqsad (unke ISR net ko todna) se peeche aakar pehla detect spot pakdein.\n4. Double-Cross Check: Agar koi source in logon se mila hua lage, toh turant risk score badhayein.'
+        },
+        {
+          title: 'SCENARIO #3: BANK / HAWALA & HOSPITAL LEAD',
+          desc: 'Ek hawala/cash movement ki baat aur ek hospital mein achanak aaye zakhm ki khabar ek saath aati hai. Jawan kaise jodega?',
+          answer: '1. Cross-Check: Dono leads ko alag-alag source aur spot se verify karein.\n2. BOS: Hawala = Logistics/Finance; zakhm/movement = Tactics/Mobility/Logistics.\n3. 5D: Detect -> Deliver (sahi jagah/team tak info) -> Destroy (hidden BOS aur cross-border link).'
+        }
+      ];
+
+      let scenIdx = 0;
+
+      function renderScenario() {
+        const s = SCENARIOS[scenIdx % SCENARIOS.length];
+        document.getElementById('scenarioTitleLbl').textContent = s.title;
+        document.getElementById('scenarioDescLbl').textContent = s.desc;
+        document.getElementById('scenarioAnswerOutput').innerHTML = `
+          <div class="r-block emerald">
+            <div class="r-title" style="color:#6ee7b7;">Ideal Jawan Kadam (5D, Reverse 5D &amp; BOS)</div>
+            <div class="r-body">${s.answer}</div>
+          </div>
+        `;
+      }
+
+      document.getElementById('nextScenarioBtn').addEventListener('click', () => {
+        scenIdx++;
+        document.getElementById('jawanActionInput').value = '';
+        renderScenario();
+        notify('Agla shahar scenario load ho gaya');
+      });
+
+      document.getElementById('checkScenarioBtn').addEventListener('click', () => {
+        const userAns = document.getElementById('jawanActionInput').value.trim();
+        renderScenario();
+        if (userAns) {
+          document.getElementById('scenarioAnswerOutput').innerHTML += `
+            <div class="r-block cyan">
+              <div class="r-title">Aapka Likha Kadam</div>
+              <div class="r-body">"${userAns}" — Ise upar diye gaye 5D, Reverse 5D, BOS aur double-cross check ke saath milayein.</div>
+            </div>
+          `;
+        }
+        notify('Scenario jawab dikha diya gaya');
+      });
+
+      renderScenario();
+    })();
+  </script>
+</body>
+</html>
